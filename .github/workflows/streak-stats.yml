@@ -1,0 +1,57 @@
+name: Update GitHub Streak Stats
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streak-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: "user=ayjed&theme=tokyonight&hide_border=true&background=0D1117&ring=A9BDD0&fire=8298B0&currStreakLabel=A9BDD0&sideLabels=C9D1D9&dates=8B949E&timezone=Africa%2FLagos&card_width=495&card_height=195"
+          path: ${{ runner.temp }}/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Validate and publish SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          generated="${RUNNER_TEMP}/streak.svg"
+          test -s "$generated"
+          grep -q '<svg' "$generated"
+          grep -q '</svg>' "$generated"
+          mkdir -p profile
+          cp "$generated" profile/.streak.svg.tmp
+          mv profile/.streak.svg.tmp profile/streak.svg
+
+      - name: Commit changed SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- profile/streak.svg
+          if git diff --cached --quiet -- profile/streak.svg; then
+            echo "Streak SVG is unchanged; skipping commit."
+            exit 0
+          fi
+          git commit -m "Update GitHub streak stats"
