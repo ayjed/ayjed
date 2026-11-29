@@ -55,3 +55,4 @@ jobs:
             exit 0
           fi
           git commit -m "Update GitHub streak stats"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
