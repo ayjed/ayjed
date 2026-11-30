@@ -88,7 +88,7 @@
 <!-- GITHUB STATS & GRADE -->
 <a href="https://github.com/ayjed">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ayjed&show_icons=true&include_all_commits=true&hide_border=false&border_color=353B44&border_radius=8&custom_title=GitHub%20Stats%20%26%20Grade&bg_color=171B20&title_color=A9BDD0&text_color=C9D1D9&icon_color=8298B0&ring_color=A9BDD0&card_width=500&line_height=30&rank_icon=default"
+    src=""
     alt="GitHub Stats and Grade"
     width="100%"
   />
