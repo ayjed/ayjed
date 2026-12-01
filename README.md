@@ -50,7 +50,7 @@
 <h4>Languages & Frameworks</h4>
 
 <img
-  src=""
+  src="https://skillicons.dev/icons?i=php,js,html,css,dart,flutter,mysql&theme=dark&perline=7"
   alt="Languages and Frameworks"
 />
 
