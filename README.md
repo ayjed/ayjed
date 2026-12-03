@@ -177,7 +177,7 @@ const currentFocus = {
   mobile: "Building Flutter applications",
   backend: "Developing APIs and reliable systems",
   design: "Creating intuitive UI/UX experiences",
-  web: "",
+  web: "Improving Motekra's digital presence",
   projects: ["MOTEKRA", "PICKY-X"],
   approach: "Build. Test. Improve. Ship."
 };
