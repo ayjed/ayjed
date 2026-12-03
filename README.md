@@ -35,7 +35,7 @@
 </p>
 
 <img
-  src="https://img.shields.io/badge/Open_to-Opportunities-292D32?style=flat&logoColor=A9BDD0"
+  src=""
   alt="Open to Opportunities"
 />
 
