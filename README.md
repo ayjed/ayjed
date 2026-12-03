@@ -88,7 +88,7 @@
 <!-- GITHUB STATS & GRADE -->
 <a href="https://github.com/ayjed">
   <img
-    src="profile/stats.svg"
+    src="profile/stats.svg?v=f6f48ccc93761fc49132492f85725265078cca34ea5c1eb14b2f648f430388b3"
     alt="GitHub Stats and Grade"
     width="100%"
   />
@@ -100,7 +100,7 @@
 <!-- MOST USED LANGUAGES -->
 <a href="https://github.com/ayjed?tab=repositories">
   <img
-    src="profile/top-langs.svg"
+    src="profile/top-langs.svg?v=449073420324d0c57510aa724e54e758e5004bd633e67bdf1b2611377abbf465"
     alt="Most Used Languages"
     width="100%"
   />
