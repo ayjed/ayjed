@@ -59,23 +59,68 @@ jobs:
               root = ET.parse(filename).getroot()
               if root.tag != "{http://www.w3.org/2000/svg}svg":
                   raise SystemExit(f"{filename} is not an SVG document")
+              if not list(root):
+                  raise SystemExit(f"{filename} contains no SVG content")
           PY
           mkdir -p profile
           cp "$stats" profile/.stats.svg.tmp
           cp "$languages" profile/.top-langs.svg.tmp
           mv profile/.stats.svg.tmp profile/stats.svg
           mv profile/.top-langs.svg.tmp profile/top-langs.svg
+          python - <<'PY'
+          import hashlib
+          import re
+          from pathlib import Path
 
-      - name: Commit changed SVGs
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+          for filename in ("stats.svg", "top-langs.svg"):
+              image_path = f"profile/{filename}"
+              digest = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
+              pattern = re.compile(
+                  r'(?P<prefix>src=["\'])'
+                  + re.escape(image_path)
+                  + r'(?:\?[^"\']*)?(?P<quote>["\'])'
+              )
+              readme, count = pattern.subn(
+                  lambda match: (
+                      f"{match.group('prefix')}{image_path}"
+                      f"?v={digest}{match.group('quote')}"
+                  ),
+                  readme,
+              )
+              if count != 1:
+                  raise SystemExit(
+                      f"Expected one README image reference for {image_path}; found {count}"
+                  )
+          readme_path.write_text(readme, encoding="utf-8")
+          PY
+
+      - name: Commit changed profile cards
         shell: bash
         run: |
           set -euo pipefail
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- profile/stats.svg profile/top-langs.svg
-          if git diff --cached --quiet -- profile/stats.svg profile/top-langs.svg; then
-            echo "Profile statistics are unchanged; skipping commit."
+          git add -- README.md profile/stats.svg profile/top-langs.svg
+          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg; then
+            echo "Profile cards are unchanged; skipping commit."
             exit 0
           fi
           git commit -m "Update profile statistics"
-          git push origin "HEAD:${GITHUB_REF}"
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF}"
+            if ! git rebase FETCH_HEAD; then
+              echo "::error::Unable to rebase profile statistics onto ${GITHUB_REF}"
+              exit 1
+            fi
+            if git push origin "HEAD:${GITHUB_REF}"; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Push attempt ${attempt} failed; retrying after refreshing the target branch."
+              sleep "$((attempt * 2))"
+            fi
+          done
+          echo "::error::Unable to push profile statistics after 3 attempts."
+          exit 1
