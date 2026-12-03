@@ -20,7 +20,7 @@
 <!-- PROFILE VIEWS -->
 <p>
  <img
-    src=""
+    src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=1C2025&style=flat"
     alt="Profile Views"
   /> 
 </p>
