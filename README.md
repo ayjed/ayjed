@@ -88,7 +88,7 @@
 <!-- GITHUB STATS & GRADE -->
 <a href="https://github.com/ayjed">
   <img
-    src="profile/stats.svg?v=3ae50bf442a7836996e4d5bb162b1752f6899102287605bce672b333035a22fe"
+    src="profile/stats.svg?v=ca7df332ff679f91eb242b4b641a068122f6dcb00f579041c2168b552a096357"
     alt="GitHub Stats and Grade"
     width="100%"
   />
