@@ -13,8 +13,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: streak-stats-${{ github.ref }}
-  cancel-in-progress: false
+  group: profile-assets-${{ github.ref }}
+  queue: max
 
 jobs:
   update-streak:
@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
@@ -55,4 +57,20 @@ jobs:
             exit 0
           fi
           git commit -m "Update GitHub streak stats"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF}"
+            if ! git rebase FETCH_HEAD; then
+              echo "::error::Unable to rebase streak stats onto ${GITHUB_REF}"
+              git rebase --abort
+              exit 1
+            fi
+            if git push origin "HEAD:${GITHUB_REF}"; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Push attempt ${attempt} failed; retrying after refreshing the target branch."
+              sleep "$((attempt * 2))"
+            fi
+          done
+          echo "::error::Unable to push streak stats after 3 attempts."
+          exit 1
