@@ -12,8 +12,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: streak-stats-${{ github.ref }}
-  cancel-in-progress: false
+  group: profile-assets-${{ github.ref }}
+  queue: max
 
 jobs:
   update-profile-stats:
@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
 
       - name: Generate GitHub Stats card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
@@ -112,6 +114,7 @@ jobs:
             git fetch origin "${GITHUB_REF}"
             if ! git rebase FETCH_HEAD; then
               echo "::error::Unable to rebase profile statistics onto ${GITHUB_REF}"
+              git rebase --abort
               exit 1
             fi
             if git push origin "HEAD:${GITHUB_REF}"; then
