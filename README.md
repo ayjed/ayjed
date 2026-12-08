@@ -98,7 +98,7 @@ Create a practical solution using the right technology.
 
 <td align="center" valign="middle" width="25%">
 
-<h3>🚀 Improve</h3>
+<h3>📈 Improve</h3>
 
 <p>
 Measure the result, iterate and simplify.
