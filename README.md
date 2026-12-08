@@ -41,6 +41,52 @@
 
 </div>
 
+<!-- SITEPULSE PROJECT SPOTLIGHT -->
+<div align="center">
+
+<h3>Try SitePulse — Open-Source Website Monitoring</h3>
+
+Monitor uptime. Track TLS expiry. Stay ahead of incidents.
+
+<a href="https://github.com/ayjed/SitePulse">
+  <img
+    src="https://img.shields.io/badge/EXPLORE%20PROJECT-SITEPULSE-292D32?style=for-the-badge&amp;logo=github&amp;logoColor=A9BDD0&amp;labelColor=1C2025"
+    alt="Explore SitePulse on GitHub"
+  />
+</a>
+
+<p>Open Source · Self-Hosted · MIT License</p>
+<sub>Currently in pre-release; the repository's accessibility release gate remains open.</sub>
+
+</div>
+
+<!-- PROBLEM SOLVING APPROACH -->
+<details open>
+<summary><strong>How I Approach Problems</strong></summary>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="25%">
+<h3>◎ Notice</h3>
+<p>Identify what is slow, repetitive, confusing, or inefficient.</p>
+</td>
+<td align="center" valign="top" width="25%">
+<h3>⌕ Understand</h3>
+<p>Break down the workflow, constraints, and root cause.</p>
+</td>
+<td align="center" valign="top" width="25%">
+<h3>⌘ Build</h3>
+<p>Create practical solutions using the right technologies.</p>
+</td>
+<td align="center" valign="top" width="25%">
+<h3>↻ Improve</h3>
+<p>Test results, learn from feedback, iterate, and simplify.</p>
+</td>
+</tr>
+</table>
+
+</details>
+
 <!-- SKILLS & TOOLS -->
 <details open>
 <summary><strong>Skills & Tools</strong></summary>
@@ -61,6 +107,119 @@
   alt="Development and Design Tools"
 />
 
+</div>
+
+</details>
+
+<!-- CURRENT BUILDING INTERESTS -->
+<details open>
+<summary><strong>Things I'm Building & Exploring</strong></summary>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="33%">
+<h3>▣ Practical Software</h3>
+<p>Building mobile and web applications that solve real-world problems and improve everyday workflows.</p>
+</td>
+<td align="center" valign="top" width="33%">
+<h3>⌘ APIs &amp; Automation</h3>
+<p>Developing APIs, integrations, and automated systems that connect applications and simplify processes.</p>
+</td>
+<td align="center" valign="top" width="33%">
+<h3>◈ Product Design</h3>
+<p>Creating intuitive interfaces and thoughtful digital experiences through UI/UX design.</p>
+</td>
+</tr>
+</table>
+
+</details>
+
+<!-- FEATURED PROJECTS -->
+<details open>
+<summary><strong>Featured Projects</strong></summary>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%">
+
+<h3>SitePulse</h3>
+
+<a href="https://github.com/ayjed/SitePulse">
+  <img
+    src="profile/projects/sitepulse-preview.png"
+    alt="SitePulse project homepage with uptime monitoring dashboard, TLS monitoring, and incident alert features"
+    width="100%"
+  />
+</a>
+
+<p>
+  <a href="https://github.com/ayjed/SitePulse">
+    <img src="https://img.shields.io/badge/GitHub-Repository-292D32?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;labelColor=1C2025" alt="SitePulse GitHub repository" />
+  </a>
+  <a href="https://github.com/ayjed/SitePulse#readme">
+    <img src="https://img.shields.io/badge/Project-Documentation-292D32?style=flat&amp;logo=readthedocs&amp;logoColor=A9BDD0&amp;labelColor=1C2025" alt="SitePulse project documentation" />
+  </a>
+</p>
+<p>
+  <a href="https://github.com/ayjed/SitePulse/stargazers">
+    <img src="https://img.shields.io/github/stars/ayjed/SitePulse?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;label=Stars&amp;color=292D32&amp;labelColor=1C2025" alt="SitePulse GitHub stars" />
+  </a>
+  <a href="https://github.com/ayjed/SitePulse/network/members">
+    <img src="https://img.shields.io/github/forks/ayjed/SitePulse?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;label=Forks&amp;color=292D32&amp;labelColor=1C2025" alt="SitePulse GitHub forks" />
+  </a>
+  <a href="https://github.com/ayjed/SitePulse/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/ayjed/SitePulse?style=flat&amp;color=292D32&amp;labelColor=1C2025" alt="SitePulse MIT license" />
+  </a>
+</p>
+<p><strong>Laravel · PHP · Livewire · Tailwind CSS</strong></p>
+<p>An open-source, self-hosted HTTP/HTTPS monitoring project for uptime checks, TLS expiry tracking, latency history, and incident alerts.</p>
+<sub>Pre-release project preview; the embedded dashboard uses synthetic test data.</sub>
+
+</td>
+<td align="center" valign="top" width="50%">
+
+<h3>MOTEKRA</h3>
+
+<a href="https://www.motekra.com">
+  <img
+    src="profile/projects/motekra-preview.png"
+    alt="MOTEKRA responsive website preview with blue-and-white branding and laptop and mobile product screens"
+    width="100%"
+  />
+</a>
+
+<p>
+  <a href="https://github.com/ayjed/MOTEKRA">
+    <img src="https://img.shields.io/badge/GitHub-Repository-292D32?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;labelColor=1C2025" alt="MOTEKRA GitHub repository" />
+  </a>
+  <a href="https://www.motekra.com">
+    <img src="https://img.shields.io/badge/Website-Live-292D32?style=flat&amp;logo=googlechrome&amp;logoColor=A9BDD0&amp;labelColor=1C2025" alt="MOTEKRA website is online" />
+  </a>
+  <img src="https://img.shields.io/badge/Responsive-Design-292D32?style=flat&amp;logoColor=A9BDD0&amp;labelColor=1C2025" alt="Responsive design" />
+</p>
+<p>
+  <a href="https://github.com/ayjed/MOTEKRA/stargazers">
+    <img src="https://img.shields.io/github/stars/ayjed/MOTEKRA?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;label=Stars&amp;color=292D32&amp;labelColor=1C2025" alt="MOTEKRA GitHub stars" />
+  </a>
+  <a href="https://github.com/ayjed/MOTEKRA/network/members">
+    <img src="https://img.shields.io/github/forks/ayjed/MOTEKRA?style=flat&amp;logo=github&amp;logoColor=A9BDD0&amp;label=Forks&amp;color=292D32&amp;labelColor=1C2025" alt="MOTEKRA GitHub forks" />
+  </a>
+</p>
+<p><strong>Web Development · Mobile Applications · UI/UX</strong></p>
+<p>A developing digital-studio preview highlighting web, mobile, and product-design work through a responsive Next.js experience.</p>
+<sub>The repository describes this build as a non-indexable preview, not a launch-ready site.</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/ayjed?tab=repositories">
+  <img
+    src="https://img.shields.io/badge/Explore-More%20Projects-292D32?style=for-the-badge&amp;logo=github&amp;logoColor=A9BDD0&amp;labelColor=1C2025"
+    alt="Explore more of Ayjed's GitHub projects"
+  />
+</a>
 </div>
 
 </details>
@@ -151,6 +310,26 @@
 
 </details>
 
+<!-- VERIFIED GITHUB ACHIEVEMENTS -->
+<details open>
+<summary><strong>GitHub Achievements</strong></summary>
+
+<div align="center">
+
+<a href="https://github.com/ayjed?tab=achievements">
+  <img src="https://github.githubassets.com/assets/starstruck-bronze-b71ec4d7766a.png" alt="Starstruck achievement, bronze level, earned twice" width="80" />
+</a>
+<a href="https://github.com/ayjed?tab=achievements">
+  <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" alt="Pull Shark achievement, bronze level, earned twice" width="80" />
+</a>
+<a href="https://github.com/ayjed?tab=achievements">
+  <img src="https://github.githubassets.com/assets/quickdraw-default--medium-dark-477cc984c57a.png" alt="Quickdraw achievement" width="80" />
+</a>
+
+</div>
+
+</details>
+
 <!-- DEVELOPER QUOTES -->
 <details open>
 <summary><strong>Developer Quotes</strong></summary>
@@ -187,7 +366,7 @@ const currentFocus = {
 
 <!-- CONTRIBUTORS & SUPPORT -->
 <details open>
-<summary><strong>Contributors</strong></summary>
+<summary><strong>Contributors &amp; Support</strong></summary>
 
 <div align="center">
 
@@ -244,13 +423,15 @@ const currentFocus = {
 
 <sub>Open to collaborations, exciting projects, and new opportunities.</sub>
 
+</div>
+
+</details>
+
 <!-- APPROVED 105PX FOOTER WAVE -->
+<div align="center">
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2025,50:292D32,100:171B20&height=105&section=footer"
   alt="Wave Footer"
   width="100%"
 />
-
 </div>
-
-</details>
