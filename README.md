@@ -22,7 +22,7 @@
 <img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=1C2025&style=flat" alt="Profile Views"/>
 </p>
 
-<!-- IMPROVED INTRODUCTION -->
+<!-- INTRODUCTION -->
 <p>
   <strong>I turn complex ideas into simple, functional products.</strong>
 </p>
@@ -57,8 +57,10 @@
 ---
 
 <!-- HOW I APPROACH PROBLEMS -->
+<details open>
+<summary><strong>How I Approach Problems</strong></summary>
 
-## How I Approach Problems
+<br/>
 
 <table width="100%">
 <tr>
@@ -106,66 +108,64 @@ Measure the result, iterate and simplify.
 </tr>
 </table>
 
-<!-- THINGS I'M BUILDING & EXPLORING -->
+</details>
 
-## Things I'm Building & Exploring
+<!-- THINGS I'M BUILDING & EXPLORING -->
+<details open>
+<summary><strong>Things I'm Building & Exploring</strong></summary>
+
+<br/>
 
 <table width="100%">
 <tr>
 
 <td align="center" valign="top" width="33%">
 
-<br/>
-
 <img
-  src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png"
+  src="https://api.iconify.design/lucide/app-window-mac.svg?color=%238298B0"
   alt="Practical Software"
-  width="80"
-  height="80"
+  width="55"
+  height="55"
 />
 
 <h3>Practical Software</h3>
 
 <p>
-Applications and tools built around real-world problems, workflows and inefficiencies.
+Building useful applications that solve real-world problems.
 </p>
 
 </td>
 
 <td align="center" valign="top" width="33%">
 
-<br/>
-
 <img
-  src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png"
+  src="https://api.iconify.design/lucide/workflow.svg?color=%238298B0"
   alt="APIs and Automation"
-  width="80"
-  height="80"
+  width="55"
+  height="55"
 />
 
 <h3>APIs & Automation</h3>
 
 <p>
-Integrations, webhooks, automation and systems that connect otherwise disconnected workflows.
+Connecting systems and simplifying workflows through automation.
 </p>
 
 </td>
 
 <td align="center" valign="top" width="33%">
 
-<br/>
-
 <img
-  src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png"
+  src="https://api.iconify.design/lucide/panels-top-left.svg?color=%238298B0"
   alt="Product Design"
-  width="80"
-  height="80"
+  width="55"
+  height="55"
 />
 
 <h3>Product Design</h3>
 
 <p>
-Creating intuitive interfaces and thoughtful digital experiences that make software easier to use.
+Designing intuitive interfaces and meaningful digital experiences.
 </p>
 
 </td>
@@ -173,9 +173,11 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 </tr>
 </table>
 
-<!-- SKILLS & TOOLS -->
+</details>
 
-## Skills & Tools
+<!-- SKILLS & TOOLS -->
+<details open>
+<summary><strong>Skills & Tools</strong></summary>
 
 <div align="center">
 
@@ -195,9 +197,13 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 
 </div>
 
-<!-- FEATURED PROJECTS -->
+</details>
 
-## Featured Projects
+<!-- FEATURED PROJECTS -->
+<details open>
+<summary><strong>Featured Projects</strong></summary>
+
+<br/>
 
 <table width="100%">
 <tr>
@@ -271,9 +277,11 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 
 </div>
 
-<!-- GITHUB STATISTICS -->
+</details>
 
-## GitHub Statistics
+<!-- GITHUB STATISTICS -->
+<details open>
+<summary><strong>GitHub Statistics</strong></summary>
 
 <div align="center">
 
@@ -313,9 +321,11 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 
 </div>
 
-<!-- CONTRIBUTION ACTIVITY -->
+</details>
 
-## Contribution Activity
+<!-- CONTRIBUTION ACTIVITY -->
+<details open>
+<summary><strong>Contribution Activity</strong></summary>
 
 <div align="center">
 
@@ -345,9 +355,11 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 
 </div>
 
-<!-- DEVELOPER QUOTES -->
+</details>
 
-## Developer Quotes
+<!-- DEVELOPER QUOTES -->
+<details open>
+<summary><strong>Developer Quotes</strong></summary>
 
 <div align="center">
 
@@ -359,49 +371,29 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 
 </div>
 
-<!-- WHAT I'M CURRENTLY WORKING ON -->
+</details>
 
-## What I'm Currently Working On
+<!-- WHAT I'M CURRENTLY WORKING ON -->
+<details open>
+<summary><strong>What I'm Currently Working On</strong></summary>
 
 ```javascript
 const ayjed = {
   role: ["Software Developer", "UI/UX Designer"],
-
-  currentProject: {
-    SitePulse: "Open-source website monitoring and incident alerting"
-  },
-
-  areasOfFocus: [
-    "Mobile and web application development",
-    "Backend engineering and API integrations",
-    "Software architecture and system reliability",
-    "UI/UX design and digital product development",
-    "Open-source development and collaboration"
-  ],
-
-  continuouslyExploring: [
-    "Automation and developer productivity",
-    "Performance optimization",
-    "Scalable software architecture",
-    "Emerging technologies"
-  ],
-
-  developmentPhilosophy: {
-    design: "Keep it intuitive",
-    code: "Keep it clean and maintainable",
-    systems: "Keep them reliable",
-    products: "Make them genuinely useful"
-  },
-
-  mindset: "Keep learning. Keep building. Keep improving.",
-
-  openTo: ["Collaboration", "Open Source", "New Opportunities"]
+  currentProject: "SitePulse",
+  building: ["Web Applications", "Mobile Apps", "APIs"],
+  exploring: ["Automation", "System Reliability"],
+  design: "Intuitive digital experiences",
+  openTo: ["Open Source", "Collaboration", "Opportunities"],
+  mindset: "Build. Test. Improve. Ship."
 };
 ```
 
-<!-- CONTRIBUTORS & SUPPORT -->
+</details>
 
-## Contributors & Support
+<!-- CONTRIBUTORS & SUPPORT -->
+<details open>
+<summary><strong>Contributors & Support</strong></summary>
 
 <div align="center">
 
@@ -435,9 +427,11 @@ const ayjed = {
 
 </div>
 
-<!-- CONTACT ME -->
+</details>
 
-## Contact Me
+<!-- CONTACT ME -->
+<details open>
+<summary><strong>Contact Me</strong></summary>
 
 <div align="center">
 
@@ -454,6 +448,8 @@ const ayjed = {
 <sub>Open to collaborations, exciting projects and new opportunities.</sub>
 
 </div>
+
+</details>
 
 <!-- ORIGINAL 105PX FOOTER WAVE -->
 <div align="center">
