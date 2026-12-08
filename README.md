@@ -178,10 +178,52 @@ const currentFocus = {
   backend: "Developing APIs and reliable systems",
   design: "Creating intuitive UI/UX experiences",
   web: "Improving Motekra's digital presence",
-  projects: ["MOTEKRA", "PICKY-X"],
+  projects: ["MOTEKRA", "PICKY-X", "SITEPULSE"],
   approach: "Build. Test. Improve. Ship."
 };
 ```
+
+</details>
+
+<!-- CONTRIBUTORS & SUPPORT -->
+<details open>
+<summary><strong>Contributors</strong></summary>
+
+<div align="center">
+
+<h3>
+  <img
+    src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Red%20Heart.png"
+    alt="Heart"
+    width="35"
+    height="35"
+  />
+  Contributors
+</h3>
+
+<p>
+  Thank you to everyone who contributes to my projects.
+  Every pull request, issue, and idea helps make these repositories better.
+</p>
+
+
+
+<h3>☕ Fuel my next project</h3>
+
+<p>
+  My open-source work stays free, but development has real costs.
+  If you'd like to help, you can support me through
+  <a href="https://github.com/sponsors/ayjed">GitHub Sponsors</a>.
+</p>
+
+<a href="https://github.com/sponsors/ayjed">
+  <img
+    src="https://img.shields.io/badge/Sponsor_Me-292D32?style=for-the-badge&logo=githubsponsors&logoColor=A9BDD0"
+    alt="GitHub Sponsors"
+  />
+</a>
+
+</div>
 
 </details>
 
