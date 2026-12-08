@@ -367,10 +367,8 @@ Creating intuitive interfaces and thoughtful digital experiences that make softw
 const ayjed = {
   role: ["Software Developer", "UI/UX Designer"],
 
-  currentProjects: {
-    SitePulse: "Open-source website monitoring and incident alerting",
-    Motekra: "Building scalable and impactful digital products",
-    PickyX: "Developing interactive mobile experiences"
+  currentProject: {
+    SitePulse: "Open-source website monitoring and incident alerting"
   },
 
   areasOfFocus: [
