@@ -1,4 +1,3 @@
-
 <!-- AYJED | GITHUB PROFILE -->
 
 <div align="center">
@@ -17,9 +16,11 @@
   width="100%"
 />
 
-<!-- PROFILE VIEWS -->
-<p>
-<img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=1C2025&style=flat" alt="Profile Views"/>
+<!-- PROFILE VIEWS, STARS & FOLLOWERS -->
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=292D32&style=flat" alt="Profile Views"/>&nbsp;
+<img src="https://img.shields.io/github/stars/ayjed?style=flat&logo=github&logoColor=white&label=Stars&color=292D32&labelColor=555555" alt="GitHub Stars"/>&nbsp;
+<a href="https://github.com/ayjed?tab=followers"><img src="https://img.shields.io/github/followers/ayjed?style=flat&logo=github&logoColor=white&label=Followers&color=292D32&labelColor=555555" alt="GitHub Followers"/></a>
 </p>
 
 <!-- INTRODUCTION -->
