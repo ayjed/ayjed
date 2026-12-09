@@ -233,10 +233,6 @@ Designing intuitive interfaces and meaningful digital experiences.
 <strong>Laravel, PHP, Livewire, Tailwind CSS</strong> — An open-source, self-hosted website monitoring platform with uptime tracking, latency history, TLS expiry monitoring and automated incident alerts.
 </p>
 
-<p align="left">
-<sub>Currently in pre-release development. Dashboard preview uses synthetic test data.</sub>
-</p>
-
 </td>
 
 <!-- MOTEKRA -->
