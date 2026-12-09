@@ -259,10 +259,6 @@ Designing intuitive interfaces and meaningful digital experiences.
 <strong>Next.js, Web Development, Mobile Applications, UI/UX</strong> — Designing and building high-performance digital products that help ambitious businesses grow, scale and create real impact.
 </p>
 
-<p align="left">
-<sub>Currently available as a developing digital-studio website preview.</sub>
-</p>
-
 </td>
 
 </tr>
