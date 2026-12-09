@@ -300,7 +300,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=8ada96ffa8e7e3767eacf761af67808d2be6f8fcecede95d7075c6d64bbc4efc"
+  src="profile/stats.svg?v=661c568efd3c2dd7cd4dd4e0da5377b1fd14f18c63560156d1ef52b7bef5fa48"
   alt="GitHub Stats and Grade"
   width="100%"
 />
