@@ -230,7 +230,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 </p>
 
 <p align="left">
-<strong>Laravel, PHP, Livewire, Tailwind CSS</strong> — An open-source, self-hosted website monitoring platform with uptime tracking, latency history, TLS expiry monitoring and automated incident alerts.
+<strong>Laravel, PHP, Livewire, Tailwind CSS</strong> - An open-source, self-hosted website monitoring platform with uptime tracking, latency history, TLS expiry monitoring and automated incident alerts.
 </p>
 
 </td>
@@ -256,7 +256,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 </p>
 
 <p align="left">
-<strong>Next.js, Web Development, Mobile Applications, UI/UX</strong> — Designing and building high-performance digital products that help ambitious businesses grow, scale and create real impact.
+<strong>Next.js, Web Development, Mobile Applications, UI/UX</strong> - Designing and building high-performance digital products that help ambitious businesses grow, scale and create real impact.
 </p>
 
 </td>
