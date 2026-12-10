@@ -25,7 +25,7 @@
 
 <!-- INTRODUCTION -->
 <p>
-  <strong>I turn complex ideas into simple.</strong>
+  <strong>I turn complex ideas into simple, functional products.</strong>
 </p>
 
 <p>
