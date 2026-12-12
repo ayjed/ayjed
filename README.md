@@ -12,7 +12,7 @@
 <!-- ORIGINAL THREE ANIMATED MESSAGES -->
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=A9BDD0&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"
-  alt="Animated Developer Message"
+  alt=""
   width="100%"
 />
 
