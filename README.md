@@ -28,7 +28,7 @@
   <strong>I turn complex ideas into simple, functional products.</strong>
 </p>
 
-<p>
+<p>  Building reliable software at the intersection of development, design and technology. Focused on scalable applications, intuitive experiences and practical digital solutions.
 </p>
 
 <p>
