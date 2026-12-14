@@ -42,7 +42,7 @@
 <!-- SITEPULSE PROJECT SPOTLIGHT -->
 <div align="center">
 
-<h3>SitePulse — Open-Source Website Monitoring</h3>
+<h3>SitePulse - Open-Source Website Monitoring</h3>
 
 <p>Monitor uptime. Track TLS expiry. Stay ahead of incidents.</p>
 
