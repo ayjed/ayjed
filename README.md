@@ -4,8 +4,8 @@
 
 <!-- PREMIUM PROFILE HEADER -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2025,50:292D32,100:171B20&height=210&section=header&text=Ayjed&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20UI%2FUX%20Designer&descSize=15&descAlign=50&descAlignY=60&descColor=E5E7EB&animation=fadeIn"
-  alt="Ayjed - Software Developer | UI/UX Designer"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2025,50:292D32,100:171B20&height=210&section=header&text=Ayjed&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Open-Source%20Maintainer&descSize=13&descAlign=50&descAlignY=60&descColor=E5E7EB&animation=fadeIn"
+  alt="Ayjed - Software Developer | UI/UX Designer | Open-Source Maintainer"
   width="100%"
 />
 
@@ -28,7 +28,7 @@
   <strong>I turn complex ideas into simple, functional products.</strong>
 </p>
 
-<p>  Building reliable software at the intersection of development, design and technology. Focused on scalable applications, intuitive experiences and practical digital solutions.
+<p>  As a Software Developer, UI/UX Designer and Open-Source Maintainer, I build reliable software at the intersection of development, design and technology. Focused on scalable applications, intuitive experiences and practical digital solutions.
 </p>
 
 <p>
@@ -42,11 +42,18 @@
 <!-- SITEPULSE PROJECT SPOTLIGHT -->
 <div align="center">
 
-<h3>Try SitePulse - Open-Source Website Monitoring</h3>
+<h3>SitePulse — Open-Source Website Monitoring</h3>
 
 <p>Monitor uptime. Track TLS expiry. Stay ahead of incidents.</p>
 
+<p><sub>Officially released December 14, 2026.</sub></p>
+
+<p>
 <a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-SITEPULSE-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=087F68" alt="Explore SitePulse"/></a>
+<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/github/v/release/ayjed/SitePulse?label=Latest%20Release&style=for-the-badge&logo=github&logoColor=white&color=10B981&labelColor=087F68" alt="Latest SitePulse release version"/></a>
+</p>
+
+<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=087F68" alt="Download the latest SitePulse release"/></a>
 
 <p>
   <sub>Open Source · Self-Hosted · MIT License</sub>
@@ -184,7 +191,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <h3>Languages & Frameworks</h3>
 
 <img
-  src="https://skillicons.dev/icons?i=php,js,html,css,dart,flutter,mysql&theme=dark&perline=7"
+  src="https://skillicons.dev/icons?i=php,js,html,css,dart,flutter,mysql,laravel,tailwindcss&theme=dark&perline=9"
   alt="Languages and Frameworks"
 />
 
@@ -231,6 +238,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <p align="left">
 <strong>Laravel, PHP, Livewire, Tailwind CSS</strong> - An open-source, self-hosted website monitoring platform with uptime tracking, latency history, TLS expiry monitoring and automated incident alerts.
 </p>
+<p align="left"><sub>Official release published December 14, 2026.</sub></p>
 
 </td>
 
@@ -371,11 +379,12 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 ```javascript
 const ayjed = {
-  role: ["Software Developer", "UI/UX Designer"],
-  currentProject: "SitePulse",
+  role: ["Software Developer", "UI/UX Designer", "Open-Source Maintainer"],
+  currentProject: "SitePulse (officially released)",
   building: ["Web Applications", "Mobile Apps", "APIs"],
   exploring: ["Automation", "System Reliability"],
   design: "Intuitive digital experiences",
+  openSource: "Continuing open-source development and maintenance",
   openTo: ["Open Source", "Collaboration", "Opportunities"],
   mindset: "Build. Test. Improve. Ship."
 };
@@ -407,7 +416,7 @@ const ayjed = {
 
 <br/>
 
-<h3>☕ Fuel my next project</h3>
+<h3>☕ Support My Open-Source Work</h3>
 
 <p>
   My open-source work stays free, but development has real costs.
