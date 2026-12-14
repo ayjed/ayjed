@@ -299,7 +299,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=505a11ceb860b882217e225277746b85ed419d46201122ef838f3e413097aecc"
+  src="profile/stats.svg?v=6ec29a22edf311a1d829fcf3d76d05d745c6c497b7be9debbad37e890c09b139"
   alt="GitHub Stats and Grade"
   width="100%"
 />
@@ -309,7 +309,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/top-langs.svg?v=971a8fa5981899e4d1702efbcce8cc0d961a1a347755fad3addaec81e2f79a78"
+  src="profile/top-langs.svg?v=d14189185ea039e64626435352450dcaf194af21f6c6cbce89968c50a937bfdd"
   alt="Most Used Languages"
   width="100%"
 />
