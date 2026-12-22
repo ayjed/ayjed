@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-assets-main
+  queue: max
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -26,10 +30,20 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish images to output branch
-        uses: crazy-max/ghaction-github-pages@v5
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Publish snake SVGs without removing other generated assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch output "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output-branch
+          cp dist/*.svg output-branch/
+          git -C output-branch config user.name "github-actions[bot]"
+          git -C output-branch config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C output-branch add -- *.svg
+          if git -C output-branch diff --cached --quiet; then
+            echo "Snake SVGs are unchanged."
+            exit 0
+          fi
+          git -C output-branch commit -m "Update contribution snake animation"
+          git -C output-branch push origin output
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-assets-${{ github.ref }}
+  group: profile-assets-main
   queue: max
 
 jobs:
