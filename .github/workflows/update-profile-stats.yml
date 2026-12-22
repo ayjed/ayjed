@@ -1,0 +1,144 @@
+name: Update Profile Statistics
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-profile-stats.yml"
+      - "scripts/generate_contributor_stats.py"
+      - "scripts/normalize_language_card.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-${{ github.ref }}
+  queue: max
+
+jobs:
+  update-profile-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+
+      - name: Generate GitHub Stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: "username=ayjed&show_icons=true&include_all_commits=true&hide_border=false&border_color=353B44&border_radius=8&custom_title=GitHub%20Stats%20%26%20Grade&bg_color=171B20&title_color=A9BDD0&text_color=C9D1D9&icon_color=8298B0&ring_color=A9BDD0&card_width=500&line_height=30&rank_icon=default&show=contributions"
+          path: ${{ runner.temp }}/profile-stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Generate Most Used Languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: "username=ayjed&layout=compact&langs_count=8&hide_border=false&border_color=353B44&border_radius=8&custom_title=Most%20Used%20Languages&bg_color=171B20&title_color=A9BDD0&text_color=C9D1D9&card_width=500"
+          path: ${{ runner.temp }}/profile-stats/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: 2.3.1
+          fail_on_error: true
+
+      - name: Match language card canvas to stats card
+        run: python scripts/normalize_language_card.py "${RUNNER_TEMP}/profile-stats/top-langs.svg"
+
+      - name: Generate Contributor Statistics card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_contributor_stats.py --output "${RUNNER_TEMP}/profile-stats/contributors.svg"
+
+      - name: Validate and publish SVGs
+        shell: bash
+        run: |
+          set -euo pipefail
+          stats="${RUNNER_TEMP}/profile-stats/stats.svg"
+          languages="${RUNNER_TEMP}/profile-stats/top-langs.svg"
+          contributors="${RUNNER_TEMP}/profile-stats/contributors.svg"
+          test -s "$stats"
+          test -s "$languages"
+          test -s "$contributors"
+          python - "$stats" "$languages" "$contributors" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+
+          for filename in sys.argv[1:]:
+              root = ET.parse(filename).getroot()
+              if root.tag != "{http://www.w3.org/2000/svg}svg":
+                  raise SystemExit(f"{filename} is not an SVG document")
+              if not list(root):
+                  raise SystemExit(f"{filename} contains no SVG content")
+          PY
+          mkdir -p profile
+          cp "$stats" profile/.stats.svg.tmp
+          cp "$languages" profile/.top-langs.svg.tmp
+          cp "$contributors" profile/.contributors.svg.tmp
+          mv profile/.stats.svg.tmp profile/stats.svg
+          mv profile/.top-langs.svg.tmp profile/top-langs.svg
+          mv profile/.contributors.svg.tmp profile/contributors.svg
+          python - <<'PY'
+          import hashlib
+          import re
+          from pathlib import Path
+
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+          for filename in ("stats.svg", "top-langs.svg", "contributors.svg"):
+              image_path = f"profile/{filename}"
+              digest = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
+              pattern = re.compile(
+                  r'(?P<prefix>src=["\'])'
+                  + re.escape(image_path)
+                  + r'(?:\?[^"\']*)?(?P<quote>["\'])'
+              )
+              readme, count = pattern.subn(
+                  lambda match: (
+                      f"{match.group('prefix')}{image_path}"
+                      f"?v={digest}{match.group('quote')}"
+                  ),
+                  readme,
+              )
+              if count != 1:
+                  raise SystemExit(
+                      f"Expected one README image reference for {image_path}; found {count}"
+                  )
+          readme_path.write_text(readme, encoding="utf-8")
+          PY
+
+      - name: Commit changed profile cards
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg
+          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg; then
+            echo "Profile cards are unchanged; skipping commit."
+            exit 0
+          fi
+          git commit -m "Update profile statistics"
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF}"
+            if ! git rebase FETCH_HEAD; then
+              echo "::error::Unable to rebase profile statistics onto ${GITHUB_REF}"
+              git rebase --abort
+              exit 1
+            fi
+            if git push origin "HEAD:${GITHUB_REF}"; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Push attempt ${attempt} failed; retrying after refreshing the target branch."
+              sleep "$((attempt * 2))"
+            fi
+          done
+          echo "::error::Unable to push profile statistics after 3 attempts."
+          exit 1
