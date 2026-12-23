@@ -252,7 +252,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=01965c05fae6ec4606b4a8755fdef725e42a8dd49d4a5a6f18549a3a51ffb533"
+  src="profile/stats.svg?v=06da90acaf04c79cd4ea3d98568fa6e717ab442155b88f5a9a0ca50cdcf7d0ae"
   alt="GitHub Stats and Grade"
   width="100%"
 />
@@ -274,7 +274,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <!-- CONTRIBUTOR STATISTICS CARD -->
 <img
-  src="profile/contributors.svg?v=ea24b04c008d8e539212a3ad640a1a5639b60c6bf8cbab5ae00a01babeea2032"
+  src="profile/contributors.svg?v=00cdb7f4a793779ecdf67f620d7c6a0f667eb40c9379ef24b10fdeb7ff3818a6"
   alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution"
   width="100%"
 />
