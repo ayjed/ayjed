@@ -252,7 +252,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=06da90acaf04c79cd4ea3d98568fa6e717ab442155b88f5a9a0ca50cdcf7d0ae"
+  src="profile/stats.svg?v=66417aed96f15e63e516b194a3b90afb16cf4b54b16f70a14d9ecf7ed794cd03"
   alt="GitHub Stats and Grade"
   width="100%"
 />
@@ -262,7 +262,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/top-langs.svg?v=e67beffd7f1d9ddd15c86d898aca36ebbf68642f46852aaeda83a0ee36741aa8"
+  src="profile/top-langs.svg?v=ccb2e370c591b2a36b54eb584dcf08d7b80e8a209ada9df593bbfff88e0cafda"
   alt="Most Used Languages"
   width="100%"
 />
@@ -274,7 +274,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <!-- CONTRIBUTOR STATISTICS CARD -->
 <img
-  src="profile/contributors.svg?v=00cdb7f4a793779ecdf67f620d7c6a0f667eb40c9379ef24b10fdeb7ff3818a6"
+  src="profile/contributors.svg?v=82a17da0c737708414b25623a8c1c8ff6e57646d625cbd44ce95a5e451ae4e2b"
   alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution"
   width="100%"
 />
