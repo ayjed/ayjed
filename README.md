@@ -11,7 +11,7 @@
 
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
-<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=ec01ee0837db981f3b3354c7fb09e3c2950afee9fe54613bcda6c3284b95dc6a" alt="Profile views, GitHub stars and followers" width="480"/></a>
+<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=1ff6bc781da8f918d35ef2049b37a9db158c1199c252e872f01b4eb941ffa385" alt="Profile views, GitHub stars and followers" width="480"/></a>
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
@@ -243,7 +243,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=802d11fae4be4f90c573ce7e750112b81a4b43e20dea0526e28546f6ffbda472"
+  src="profile/stats.svg?v=3d1161db70fd6e6efa5c63858f88d12bf224016974714afbb03da2ab31c10cb4"
   alt="GitHub Stats and Grade"
   width="100%"
 />
