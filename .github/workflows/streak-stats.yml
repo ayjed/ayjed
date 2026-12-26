@@ -29,7 +29,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
         with:
-          options: "user=ayjed&theme=tokyonight&hide_border=true&background=0D1117&ring=A9BDD0&fire=8298B0&currStreakLabel=A9BDD0&sideLabels=C9D1D9&dates=8B949E&timezone=Africa%2FLagos&card_width=495&card_height=170"
+          options: "user=ayjed&hide_border=false&border=30363D&background=161B22&stroke=30363D&ring=367C91&fire=A9BDD0&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=A9BDD0&sideLabels=C9D1D9&dates=8B949E&timezone=Africa%2FLagos&card_width=495&card_height=170"
           path: ${{ runner.temp }}/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

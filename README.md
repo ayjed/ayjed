@@ -10,17 +10,20 @@
 />
 
 <!-- ORIGINAL THREE ANIMATED MESSAGES -->
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=A9BDD0&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"
-  alt="Animated Developer Message"
-  width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=30363D&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"/>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=A9BDD0&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"
+    alt="Animated Developer Message"
+    width="100%"
+  />
+</picture>
 
 <!-- PROFILE VIEWS, STARS & FOLLOWERS -->
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=292D32&style=flat" alt="Profile Views"/>&nbsp;
-<img src="https://img.shields.io/github/stars/ayjed?style=flat&logo=github&logoColor=white&label=Stars&color=292D32&labelColor=555555" alt="GitHub Stars"/>&nbsp;
-<a href="https://github.com/ayjed?tab=followers"><img src="https://img.shields.io/github/followers/ayjed?style=flat&logo=github&logoColor=white&label=Followers&color=292D32&labelColor=555555" alt="GitHub Followers"/></a>
+<img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=367C91&style=flat" alt="Profile Views"/>&nbsp;
+<img src="https://img.shields.io/github/stars/ayjed?style=flat&logo=github&logoColor=F0F6FC&label=Stars&color=367C91&labelColor=161B22" alt="GitHub Stars"/>&nbsp;
+<a href="https://github.com/ayjed?tab=followers"><img src="https://img.shields.io/github/followers/ayjed?style=flat&logo=github&logoColor=F0F6FC&label=Followers&color=367C91&labelColor=161B22" alt="GitHub Followers"/></a>
 </p>
 
 <!-- INTRODUCTION -->
@@ -31,7 +34,7 @@
 <p>I build scalable applications, craft intuitive digital experiences and contribute to open-source software that solves real-world problems.</p>
 
 <p>
-<img src="https://img.shields.io/badge/Open_to-Opportunities-292D32?style=flat&logoColor=A9BDD0" alt="Open to Opportunities"/>
+<img src="https://img.shields.io/badge/Open_to-Opportunities-367C91?style=flat&labelColor=161B22" alt="Open to Opportunities"/>
 </p>
 
 </div>
@@ -46,10 +49,10 @@
 <p>Monitor uptime. Track TLS expiry. Stay ahead of incidents.</p>
 
 <p>
-<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-SITEPULSE-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=087F68" alt="Explore SitePulse"/></a>
-<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/github/v/release/ayjed/SitePulse?label=Latest%20Release&style=for-the-badge&logo=github&logoColor=white&color=10B981&labelColor=087F68" alt="Latest SitePulse release version"/></a>
+<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-SITEPULSE-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Explore SitePulse"/></a>
+<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/github/v/release/ayjed/SitePulse?label=Latest%20Release&style=for-the-badge&logo=github&logoColor=F0F6FC&color=367C91&labelColor=161B22" alt="Latest SitePulse release version"/></a>
 </p>
-<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-10B981?style=for-the-badge&logo=github&logoColor=white&labelColor=087F68" alt="Download the latest SitePulse release"/></a>
+<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Download the latest SitePulse release"/></a>
 <p>
   <sub>Open Source · Self-Hosted · MIT License</sub>
 </p>
@@ -104,7 +107,7 @@
 <td align="center" valign="top" width="33%">
 
 <img
-  src="https://api.iconify.design/lucide/app-window-mac.svg?color=%238298B0"
+  src="https://api.iconify.design/lucide/app-window-mac.svg?color=%23367C91"
   alt="Practical Software"
   width="41"
   height="41"
@@ -121,7 +124,7 @@ Building useful applications that solve real-world problems.
 <td align="center" valign="top" width="33%">
 
 <img
-  src="https://api.iconify.design/lucide/workflow.svg?color=%238298B0"
+  src="https://api.iconify.design/lucide/workflow.svg?color=%23367C91"
   alt="APIs and Automation"
   width="41"
   height="41"
@@ -138,7 +141,7 @@ Connecting systems and simplifying workflows through automation.
 <td align="center" valign="top" width="33%">
 
 <img
-  src="https://api.iconify.design/lucide/panels-top-left.svg?color=%238298B0"
+  src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23367C91"
   alt="Product Design"
   width="41"
   height="41"
@@ -196,8 +199,8 @@ Designing intuitive interfaces and meaningful digital experiences.
 <a href="https://github.com/ayjed/SitePulse"><img src="profile/projects/sitepulse-preview.png" alt="SitePulse Homepage and Monitoring Dashboard" width="100%"/></a>
 
 <p align="center">
-<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/GITHUB-REPO-292D32?style=for-the-badge&logo=github&logoColor=white&labelColor=424B57" alt="SitePulse Repository"/></a>&nbsp;
-<a href="https://github.com/ayjed/SitePulse#readme"><img src="https://img.shields.io/badge/PROJECT-DOCS-10B981?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=087F68" alt="SitePulse Documentation"/></a>
+<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/GITHUB-REPO-30363D?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="SitePulse Repository"/></a>&nbsp;
+<a href="https://github.com/ayjed/SitePulse#readme"><img src="https://img.shields.io/badge/PROJECT-DOCS-367C91?style=for-the-badge&logo=readthedocs&logoColor=F0F6FC&labelColor=161B22" alt="SitePulse Documentation"/></a>
 </p>
 
 <p align="left">An open-source, self-hosted monitoring platform for uptime, TLS expiry and incident alerts.</p>
@@ -213,8 +216,8 @@ Designing intuitive interfaces and meaningful digital experiences.
 <a href="https://www.motekra.com"><img src="profile/projects/motekra-preview.png" alt="Motekra Website and Digital Product Preview" width="100%"/></a>
 
 <p align="center">
-<a href="https://github.com/ayjed/MOTEKRA"><img src="https://img.shields.io/badge/GITHUB-REPO-292D32?style=for-the-badge&logo=github&logoColor=white&labelColor=424B57" alt="Motekra Repository"/></a>&nbsp;
-<a href="https://www.motekra.com"><img src="https://img.shields.io/badge/VIEW-WEBSITE-087DE0?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=424B57" alt="Motekra Website"/></a>
+<a href="https://github.com/ayjed/MOTEKRA"><img src="https://img.shields.io/badge/GITHUB-REPO-30363D?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Motekra Repository"/></a>&nbsp;
+<a href="https://www.motekra.com"><img src="https://img.shields.io/badge/VIEW-WEBSITE-367C91?style=for-the-badge&logo=googlechrome&logoColor=F0F6FC&labelColor=161B22" alt="Motekra Website"/></a>
 </p>
 
 <p align="left">High-performance web and mobile products designed to help ambitious businesses grow and create impact.</p>
@@ -226,7 +229,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <div align="center">
 
-<a href="https://github.com/ayjed?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MORE%20PROJECTS-292D32?style=for-the-badge&logo=github&logoColor=white&labelColor=424B57" alt="Explore More Projects"/></a>
+<a href="https://github.com/ayjed?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MORE%20PROJECTS-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Explore More Projects"/></a>
 
 </div>
 
@@ -252,7 +255,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=8de8bd3de221743f7fc9d0cbd4ebf381c6f6bca0bd79096e5e4c76a75a07a552"
+  src="profile/stats.svg?v=9ce94c360904b2087058823442c0fc7cd03ccf906cd2f60c1bee69c0d355e7b0"
   alt="GitHub Stats and Grade"
   width="100%"
 />
@@ -262,7 +265,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/top-langs.svg?v=a06284552ff62a68ce6dc6f5424323848269effb44d60dcd4def6d3e75367807"
+  src="profile/top-langs.svg?v=bf0effcb776eb5cc1549b9a5e886a32c73d81f1b97a915d63f9992734155292e"
   alt="Most Used Languages"
   width="100%"
 />
@@ -274,7 +277,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <!-- CONTRIBUTOR STATISTICS CARD -->
 <img
-  src="profile/contributors.svg?v=8a232ba547dc16632cf1d9ab6ccda9f0a5730eeb3e26e961304c5e98536d5684"
+  src="profile/contributors.svg?v=d3dfa242b68238026419a579d89cb44ae5712854cd7357e980dacce7710dc050"
   alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution"
   width="100%"
 />
@@ -291,7 +294,7 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <!-- CONTRIBUTION GRAPH -->
 <img
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayjed&bg_color=0D1117&color=A9BDD0&line=8298B0&point=D6E0EA&area=true&area_color=292D32&hide_border=true&custom_title=Contribution%20Activity"
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayjed&bg_color=0D1117&color=A9BDD0&line=367C91&point=F0F6FC&area=true&area_color=367C91&hide_border=true&custom_title=Contribution%20Activity"
   alt="GitHub Contribution Activity Graph"
   width="100%"
 />
@@ -323,11 +326,14 @@ Designing intuitive interfaces and meaningful digital experiences.
 
 <div align="center">
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&weight=500&duration=3200&pause=2200&color=A9BDD0&center=true&vCenter=true&width=1050&height=36&repeat=true&lines=Design+is+how+it+works.+-+Steve+Jobs;Talk+is+cheap.+Show+me+the+code.+-+Linus+Torvalds;The+best+way+to+predict+the+future+is+to+invent+it.+-+Alan+Kay;Good+programmers+write+code+that+humans+can+understand.+-+Martin+Fowler;Premature+optimization+is+the+root+of+all+evil.+-+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+-+Edsger+Dijkstra;Debugging+is+twice+as+hard+as+writing+the+code.+-+Brian+Kernighan"
-  alt="Animated Developer Quotes"
-  width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&weight=500&duration=3200&pause=2200&color=30363D&center=true&vCenter=true&width=1050&height=36&repeat=true&lines=Design+is+how+it+works.+-+Steve+Jobs;Talk+is+cheap.+Show+me+the+code.+-+Linus+Torvalds;The+best+way+to+predict+the+future+is+to+invent+it.+-+Alan+Kay;Good+programmers+write+code+that+humans+can+understand.+-+Martin+Fowler;Premature+optimization+is+the+root+of+all+evil.+-+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+-+Edsger+Dijkstra;Debugging+is+twice+as+hard+as+writing+the+code.+-+Brian+Kernighan"/>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&weight=500&duration=3200&pause=2200&color=A9BDD0&center=true&vCenter=true&width=1050&height=36&repeat=true&lines=Design+is+how+it+works.+-+Steve+Jobs;Talk+is+cheap.+Show+me+the+code.+-+Linus+Torvalds;The+best+way+to+predict+the+future+is+to+invent+it.+-+Alan+Kay;Good+programmers+write+code+that+humans+can+understand.+-+Martin+Fowler;Premature+optimization+is+the+root+of+all+evil.+-+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+-+Edsger+Dijkstra;Debugging+is+twice+as+hard+as+writing+the+code.+-+Brian+Kernighan"
+    alt="Animated Developer Quotes"
+    width="100%"
+  />
+</picture>
 
 </div>
 
@@ -380,7 +386,7 @@ const ayjed = {
   If you'd like to help, consider supporting my work through GitHub Sponsors.
 </p>
 
-<a href="https://github.com/sponsors/ayjed"><img src="https://img.shields.io/badge/SPONSOR-MY%20WORK-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=424B57" alt="GitHub Sponsors"/></a>
+<a href="https://github.com/sponsors/ayjed"><img src="https://img.shields.io/badge/SPONSOR-MY%20WORK-367C91?style=for-the-badge&logo=githubsponsors&logoColor=F0F6FC&labelColor=161B22" alt="GitHub Sponsors"/></a>
 
 </div>
 
@@ -406,13 +412,6 @@ const ayjed = {
 
 </details>
 
-<!-- ORIGINAL 105PX FOOTER WAVE -->
 <div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2025,50:292D32,100:171B20&height=105&section=footer"
-  alt="Wave Footer"
-  width="100%"
-/>
-
+  <img src="profile/footer.svg" alt="" width="100%"/>
 </div>

@@ -193,7 +193,7 @@ def fetch_repositories(api: GitHubApi) -> list[dict[str, object]]:
     )
     return [
         repo for repo in repositories
-        if repo.get("private") is False and isinstance(repo.get("name"), str)
+        if repo.get("private") is False and repo.get("fork") is False and isinstance(repo.get("name"), str)
     ]
 
 
@@ -308,64 +308,95 @@ def svg_card(people: dict[str, dict[str, object]], external_repositories: int, c
     external = [person for key, person in people.items() if key != OWNER.casefold()]
     external_total = sum(int(person["contributions"]) for person in external)
     top = sorted(external, key=lambda person: (-int(person["contributions"]), str(person["login"]).casefold()))[:5]
-    max_count = max((int(person["contributions"]) for person in top), default=0)
-    elements: list[str] = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title desc">',
-        '<title id="title">GitHub Contributor Statistics</title>',
-        '<desc id="desc">Unique human contributors, repositories with external contributors, merged co-authored pull requests, and the top five external contributors.</desc>',
-        '<rect width="799" height="319" x="0.5" y="0.5" rx="8" fill="#171B20" stroke="#353B44"/>',
-        '<g font-family="Segoe UI, Ubuntu, Helvetica, sans-serif">',
-        '<text x="26" y="31" font-size="19" font-weight="600" fill="#A9BDD0">Contributor Statistics</text>',
-    ]
-    metrics = [
-        ("Unique human contributors", all_contributors),
-        ("Repos with external contributors", external_repositories),
-        ("Merged co-authored PRs", coauthored_prs),
-    ]
-    for index, (label, value) in enumerate(metrics):
-        x = 24 + index * 254
-        elements.extend(
-            [
-                f'<rect x="{x}" y="43" width="238" height="62" rx="7" fill="#1E232A" stroke="#353B44"/>',
-                f'<text x="{x + 15}" y="67" font-size="11" font-weight="600" fill="#8B949E">{html.escape(label)}</text>',
-                f'<text x="{x + 15}" y="94" font-size="23" font-weight="700" fill="#A9BDD0">{value:,}</text>',
-            ]
-        )
-    elements.extend(
-        [
-            '<path d="M24 119H776" stroke="#353B44"/>',
-            '<text x="26" y="145" font-size="14" font-weight="600" fill="#C9D1D9">Top external contributors</text>',
-        ]
-    )
-    for index, person in enumerate(top):
-        y = 157 + index * 31
-        clip_id = f"avatar-{index}"
-        login = str(person["login"])
+    contributors = []
+    for person in top:
         count = int(person["contributions"])
-        avatar = html.escape(str(person["avatar_data_uri"]), quote=True)
-        escaped_login = html.escape(login)
         share = (count / external_total * 100) if external_total else 0
-        bar_width = (count / max_count * 168) if max_count else 0
-        elements.extend(
-            [
-                f'<defs><clipPath id="{clip_id}"><circle cx="39" cy="{y + 12}" r="12"/></clipPath></defs>',
-                f'<circle cx="39" cy="{y + 12}" r="12" fill="#292D32"/>',
-                f'<image href="{avatar}" x="27" y="{y}" width="24" height="24" clip-path="url(#{clip_id})"/>',
-                f'<text x="60" y="{y + 17}" font-size="13" font-weight="600" fill="#C9D1D9">{escaped_login}</text>',
-                f'<text x="430" y="{y + 17}" text-anchor="end" font-size="11" fill="#8B949E">{count:,}</text>',
-                f'<rect x="454" y="{y + 4}" width="168" height="16" rx="8" fill="#292D32"/>',
-                f'<rect x="454" y="{y + 4}" width="{bar_width:.2f}" height="16" rx="8" fill="#8298B0"/>',
-                f'<text x="774" y="{y + 17}" text-anchor="end" font-size="11" font-weight="600" fill="#A9BDD0">{share:.1f}%</text>',
-            ]
-        )
-    if not top:
-        elements.append('<text x="26" y="229" font-size="13" fill="#8B949E">No attributed external human contributors found.</text>')
-    elements.extend(
-        [
-            '</g>',
-            '</svg>',
-        ]
+        contributors.append((str(person["login"]), str(person["avatar_data_uri"]), count, share))
+    return render_card(all_contributors, external_repositories, coauthored_prs, contributors)
+
+
+def render_card(
+    all_contributors: int,
+    external_repositories: int,
+    coauthored_prs: int,
+    contributors: list[tuple[str, str, int, float]],
+) -> str:
+    metrics = [
+        ("Unique human contributors", "Unique human", "contributors", all_contributors),
+        ("Repos with external contributors", "Repos with external", "contributors", external_repositories),
+        ("Merged co-authored PRs", "Co-authored", "PRs merged", coauthored_prs),
+    ]
+    description = [f"{label}: {value:,}" for label, _, _, value in metrics]
+    description.extend(
+        f"{login}: {count:,} contributions ({share:.1f}%)"
+        for login, _, count, share in contributors
     )
+    elements = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="205" viewBox="0 0 800 205" role="img" aria-labelledby="title desc">',
+        '<title id="title">Contributor Statistics</title>',
+        f'<desc id="desc">{html.escape(". ".join(description))}</desc>',
+        """<style>
+  text { font-family: "Segoe UI", Ubuntu, Helvetica, sans-serif; fill: #C9D1D9; }
+  .heading, .login { fill: #F0F6FC; }
+  /* Match the rendered 18px headings on the half-width, 500-unit cards. */
+  .heading { font-size: 18px; font-weight: 600; transform: scale(.78); }
+  .metric { font-size: 13px; }
+  .value { fill: #A9BDD0; font-size: 22px; font-weight: 700; }
+  .login { font-weight: 500; font-size: 16px; }
+  .detail { font-size: 15px; }
+  .share { fill: #A9BDD0; font-weight: 600; }
+  .mobile { display: none; }
+  @media (max-width: 600px) {
+    .desktop { display: none; }
+    .mobile { display: inline; }
+    .heading { font-size: 24px; transform: none; }
+    .metric { font-size: 21px; }
+    .value { font-size: 29px; }
+    .login { font-size: 22px; transform: translateY(-14px); }
+    .detail { font-size: 22px; }
+    .portrait { transform: translateY(-9px) scale(.85); }
+  }
+</style>""",
+        '<rect x=".5" y=".5" width="799" height="204" rx="8" fill="#161B22" stroke="#30363D"/>',
+        '<g transform="translate(26 25)"><text class="heading">Contributor Statistics</text></g>',
+        '<g text-anchor="middle">',
+        '<path class="desktop" d="M266 40v21 M534 40v21 M24 73H776" stroke="#30363D"/>',
+    ]
+    for x, (label, first, second, value) in zip((136, 400, 664), metrics):
+        elements.extend([
+            f'<g class="metric" transform="translate({x} 0)">',
+            f'<text class="desktop" y="57"><tspan class="value">{value:,}</tspan>'
+            f'<tspan dx="9" dy="-2">{label}</tspan></text>',
+            f'<text class="mobile value" x="-90" y="65">{value:,}</text>',
+            f'<text class="mobile" x="26" y="51">{first}</text>',
+            f'<text class="mobile" x="26" y="72">{second}</text>',
+            '</g>',
+        ])
+    spacing = min(300, 770 // max(1, len(contributors)))
+    for index, (login, avatar, count, share) in enumerate(contributors):
+        x = 400 + (2 * index + 1 - len(contributors)) * spacing // 2
+        clip_id = f"avatar-{index}"
+        fit = ' textLength="139" lengthAdjust="spacingAndGlyphs"' if len(login) > 13 else ""
+        elements.extend([
+            f'<g transform="translate({x} 0)">',
+            '<g transform="translate(0 115)"><g class="portrait">',
+            f'<defs><clipPath id="{clip_id}"><circle r="24"/></clipPath></defs>',
+            f'<image href="{html.escape(avatar, quote=True)}" x="-24" y="-24" width="48" height="48" clip-path="url(#{clip_id})"/>',
+            '<circle r="29" fill="none" stroke="#30363D" stroke-width="3"/>',
+            f'<circle r="29" fill="none" stroke="#367C91" stroke-width="3" pathLength="100" '
+            f'stroke-dasharray="{share:.6f} 100" transform="rotate(-90)"/>',
+            '</g></g>',
+            f'<text class="login" y="165"{fit}>{html.escape(login)}</text>',
+            f'<text class="desktop detail" y="187">{count:,}<tspan fill="#8B949E">  &#183;  </tspan>'
+            f'<tspan class="share">{share:.1f}%</tspan></text>',
+            f'<text class="mobile detail" y="173">{count:,}</text>',
+            f'<text class="mobile detail share" y="195">{share:.1f}%</text>',
+            '</g>',
+        ])
+    if not contributors:
+        elements.append('<text x="400" y="165" font-size="18">No attributed external human contributors found.</text>')
+    elements.extend(["</g>", "</svg>"])
     return "\n".join(elements) + "\n"
 
 

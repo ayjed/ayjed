@@ -48,7 +48,7 @@ def normalize(path: Path, width: int = 500, height: int = 255) -> None:
     styles = [node for node in root.iter(f"{{{SVG}}}style")]
     if len(styles) != 1 or styles[0].text is None:
         raise ValueError("expected one generated style block")
-    styles[0].text = styles[0].text.replace(
+    styles[0].text = styles[0].text.replace("#ddd;", "#30363D;").replace(
         'font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;',
         'font: 400 13px "Segoe UI", Ubuntu, Sans-Serif;',
     )
