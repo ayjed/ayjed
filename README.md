@@ -11,7 +11,7 @@
 
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
-<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=84cdbf633e5fc6e577fe1decfd6e6aa508b35b04ee9e756d7b85434c73056cc5" alt="Profile views, GitHub stars and followers" width="384"/></a>
+<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=80b77129b0682444381e64a05f1512fd10aac97444589f97d51958d09ca74f0a" alt="Profile views, GitHub stars and followers" width="384"/></a>
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
@@ -170,7 +170,7 @@
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=3d1161db70fd6e6efa5c63858f88d12bf224016974714afbb03da2ab31c10cb4"
+  src="profile/stats.svg?v=654c9c8c083ddc0672064e51651767865e5d06e980ba9d5d67922ab84988a98a"
   alt="GitHub Stats and Grade"
   width="100%"
 />
