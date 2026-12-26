@@ -4,7 +4,7 @@
 
 <!-- PREMIUM PROFILE HEADER -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:1C2025,50:292D32,100:171B20&height=210&section=header&text=Ayjed&fontSize=68&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Open-Source%20Maintainer&descSize=13&descAlignY=58&animation=fadeIn"
+  src="profile/header.svg"
   alt="Ayjed - Software Developer | UI/UX Designer | Open-Source Maintainer"
   width="100%"
 />

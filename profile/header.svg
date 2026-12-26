@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="280" viewBox="0 0 1060 280" role="img" aria-labelledby="name roles">
+  <defs>
+    <linearGradient id="teal" x2="100%" y2="20%">
+      <stop stop-color="#102127"/>
+      <stop offset="1" stop-color="#2c5565"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      path { animation: drift 16s ease-in-out infinite; }
+    }
+    @keyframes drift {
+      0%, 100% { d: path("M530 92 C577 85 602 74 621 112 C643 156 612 242 564 248 C507 255 462 247 439 208 C416 170 449 103 530 92 Z"); }
+      33% { d: path("M530 78 C575 78 628 112 628 154 C628 202 602 222 558 237 C505 255 445 225 433 186 C419 140 474 78 530 78 Z"); }
+      67% { d: path("M520 89 C571 106 608 94 626 140 C644 186 591 251 539 246 C486 241 444 221 442 169 C440 117 469 72 520 89 Z"); }
+    }
+    text { fill: white; font-family: "Segoe UI", Arial, sans-serif; text-anchor: middle; }
+    @media (prefers-color-scheme: light) {
+      text { fill: #102127; }
+      path { opacity: 0.22; }
+    }
+    #compact { display: none; }
+    @media (max-width: 650px) {
+      #roles { display: none; }
+      #compact { display: inline; }
+    }
+  </style>
+  <path transform="translate(0 -10)" fill="url(#teal)" d="M530 92 C577 85 602 74 621 112 C643 156 612 242 564 248 C507 255 462 247 439 208 C416 170 449 103 530 92 Z"/>
+  <text id="name" x="530" y="156" font-size="84" font-weight="700">AYJED</text>
+  <text id="roles" x="530" y="215" font-size="20.7" font-weight="600">Software Developer | UI/UX Designer | Open-Source Maintainer</text>
+  <text id="compact" x="530" y="209" font-size="28.8" font-weight="600">
+    <tspan>Software Developer | UI/UX Designer</tspan>
+    <tspan x="530" dy="39">Open-Source Maintainer</tspan>
+  </text>
+</svg>
