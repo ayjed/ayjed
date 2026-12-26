@@ -23,7 +23,7 @@
         </defs>
         <g clip-path='url(#outer_rectangle)'>
             <g style='isolation: isolate'>
-                <rect stroke='#30363d' stroke-opacity='1' fill='#161b22' rx='4.5' x='0.5' y='0.5' width='494' height='169'/>
+                <rect stroke='#30363d' fill='#161b22' rx='4.5' x='0.5' y='0.5' width='494' height='169'/>
             </g>
             <g style='isolation: isolate'>
                 <line x1='165' y1='21.75' x2='165' y2='157.5' vector-effect='non-scaling-stroke' stroke-width='1' stroke='#30363d' stroke-linejoin='miter' stroke-linecap='square' stroke-miterlimit='3'/>
@@ -33,7 +33,7 @@
                 <!-- Total Contributions big number -->
                 <g transform='translate(82.5, 35.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#f0f6fc' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.6s'>
-                        1,660
+                        1,661
                     </text>
                 </g>
 
@@ -62,7 +62,7 @@
                 <!-- Current Streak range -->
                 <g transform='translate(247.5, 132.5)'>
                     <text x='0' y='21' stroke-width='0' text-anchor='middle' fill='#8b949e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 0.9s'>
-                        Dec 10 - Dec 26
+                        Dec 10 - Dec 27
                     </text>
                 </g>
 
@@ -79,7 +79,7 @@
                 <!-- Current Streak big number -->
                 <g transform='translate(247.5, 35.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#f0f6fc' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='animation: currstreak 0.6s linear forwards'>
-                        17
+                        18
                     </text>
                 </g>
 
@@ -88,7 +88,7 @@
                 <!-- Longest Streak big number -->
                 <g transform='translate(412.5, 35.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#f0f6fc' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='700' font-size='28px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.2s'>
-                        17
+                        18
                     </text>
                 </g>
 
@@ -102,7 +102,7 @@
                 <!-- Longest Streak range -->
                 <g transform='translate(412.5, 101.5)'>
                     <text x='0' y='32' stroke-width='0' text-anchor='middle' fill='#8b949e' stroke='none' font-family='"Segoe UI", Ubuntu, sans-serif' font-weight='400' font-size='12px' font-style='normal' style='opacity: 0; animation: fadein 0.5s linear forwards 1.4s'>
-                        Dec 10 - Dec 26
+                        Dec 10 - Dec 27
                     </text>
                 </g>
             </g>
