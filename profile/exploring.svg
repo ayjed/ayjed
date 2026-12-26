@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="184" viewBox="0 0 864 184" role="img" aria-labelledby="title desc">
+  <title id="title">Things I'm Building &amp; Exploring</title>
+  <desc id="desc">Practical Software: Building useful applications that solve real-world problems. APIs &amp; Automation: Connecting systems and simplifying workflows through automation. Product Design: Designing intuitive interfaces and meaningful digital experiences.</desc>
+  <style>
+    svg { color: #4593A8; }
+    text { font: 14px "Segoe UI", Ubuntu, Arial, sans-serif; fill: #A9BDD0; }
+    .title { font-size: 17px; font-weight: 600; fill: #F0F6FC; }
+    .drawing { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .solid { stroke: #A9BDD0; }
+    .guide { opacity: .65; stroke-width: 1.2; }
+    .face { fill: #0D1117; }
+    .tint { fill: currentColor; fill-opacity: .18; }
+    .cursor { fill: #A9BDD0; stroke: #0D1117; }
+    @media (prefers-color-scheme: light) {
+      svg { color: #2D6E81; }
+      text { fill: #435365; }
+      .title { fill: #161B22; }
+      .solid { stroke: #435365; }
+      .face { fill: #fff; }
+      .cursor { fill: #435365; stroke: #fff; }
+    }
+  </style>
+  <defs>
+    <g id="software">
+      <g class="guide" stroke-dasharray="2 4">
+        <path d="M8 51 58 24l50 27-50 27zM58 11v66M20 20v32m76-32v32"/>
+      </g>
+      <path class="tint" d="M12 48 58 24l46 24v6L58 78 12 54Z"/>
+      <path d="m12 48 46 24 46-24M58 72v6"/>
+      <g class="solid">
+        <path d="m19 36 17-9 17 9v15l-17 9-17-9zM63 36l17-9 17 9v15l-17 9-17-9z"/>
+        <path d="m19 36 17 9 17-9M36 45v15m27-24 17 9 17-9M80 45v15"/>
+      </g>
+      <path class="tint" d="m19 36 17 9v15l-17-9zM63 36l17 9v15l-17-9z"/>
+      <path class="face" d="M38 15 58 4l20 11v16L58 42 38 31Z"/>
+      <path class="tint" d="m38 15 20 11 20-11L58 4zM38 15l20 11v16L38 31z"/>
+      <path d="M58 26v16m6-13 8-4m-8 9 5-2.5"/>
+    </g>
+    <g id="automation">
+      <path class="guide" d="M10 42h24m48 0h24M58 6v12m0 48v12"/>
+      <path d="M17 13h12l13 14m-25 44h12l13-14M99 13H87L74 27m25 44H87L74 57"/>
+      <path class="tint" d="M58 16 81 29v26L58 68 35 55V29z"/>
+      <path d="m58 22 17 10v20L58 62 41 52V32z"/>
+      <g class="solid">
+        <rect x="50" y="34" width="16" height="16" rx="3"/>
+        <path d="M55 30v4m6-4v4m-6 16v4m6-4v4M46 39h4m-4 6h4m16-6h4m-4 6h4"/>
+        <circle cx="13" cy="13" r="4"/><circle cx="103" cy="71" r="4"/>
+      </g>
+      <circle cx="13" cy="71" r="4"/><circle cx="103" cy="13" r="4"/>
+      <circle cx="7" cy="42" r="3"/><circle cx="109" cy="42" r="3"/>
+      <path fill="currentColor" stroke="none" d="M55 39h6v6h-6zM55 5h6v6h-6zM55 73h6v6h-6z"/>
+    </g>
+    <g id="design">
+      <path class="guide" stroke-dasharray="2 4" d="M6 30h104M42 5v72M91 5v71"/>
+      <g class="solid">
+        <rect x="14" y="12" width="87" height="58" rx="4"/>
+        <path d="M14 23h87M34 23v47M21 32h6m-6 7h6m-6 7h4M43 61h20"/>
+      </g>
+      <path d="M21 17.5h1m4 0h1m4 0h1"/>
+      <path class="tint" d="M43 31h47v23H43z"/>
+      <path d="M50 47l8-8 6 6 5-5 7 7"/>
+      <g class="face">
+        <path d="M40.5 28.5h5v5h-5zM87.5 28.5h5v5h-5zM40.5 51.5h5v5h-5zM87.5 51.5h5v5h-5z"/>
+      </g>
+      <path class="cursor" d="m77 46 23 12-10 2 6 10-5 3-6-10-6 8z"/>
+    </g>
+  </defs>
+  <g text-anchor="middle">
+    <g transform="translate(144 0)">
+      <use class="drawing" href="#software" transform="translate(-58 8)"/>
+      <text class="title" y="120">Practical Software</text>
+      <text y="144">Building useful applications that<tspan x="0" dy="20">solve real-world problems.</tspan></text>
+    </g>
+    <g transform="translate(432 0)">
+      <use class="drawing" href="#automation" transform="translate(-58 8)"/>
+      <text class="title" y="120">APIs &amp; Automation</text>
+      <text y="144">Connecting systems and simplifying<tspan x="0" dy="20">workflows through automation.</tspan></text>
+    </g>
+    <g transform="translate(720 0)">
+      <use class="drawing" href="#design" transform="translate(-58 8)"/>
+      <text class="title" y="120">Product Design</text>
+      <text y="144">Designing intuitive interfaces and<tspan x="0" dy="20">meaningful digital experiences.</tspan></text>
+    </g>
+  </g>
+</svg>

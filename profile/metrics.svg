@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="61" viewBox="0 0 480 61" role="img" aria-labelledby="summary">
-<title id="summary">Profile Views: 11,558 · Stars: 61 · Followers: 52</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="54" viewBox="0 0 384 54" role="img" aria-labelledby="summary">
+<title id="summary">Profile Views: 11,560 · Stars: 61 · Followers: 52</title>
 <style>
   text { font-family: "Segoe UI", Ubuntu, Arial, sans-serif; text-anchor: middle; }
-  .number { font-size: 20.7px; font-weight: 600; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
-  .label { font-size: 14px; fill: #A9BDD0; }
+  .number { font-size: 16.6px; font-weight: 500; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
+  .label { font-size: 13px; fill: #A9BDD0; }
   .divider { stroke: #30363D; }
   @media (prefers-color-scheme: light) {
     .number { fill: #161B22; }
     .label { fill: #435365; }
     .divider { stroke: #A9BDD0; }
   }
-  @media (max-width: 400px) { .label { font-size: 17px; } }
+  @media (max-width: 350px) { .label { font-size: 15px; } }
 </style>
-<path class="divider" d="M160 10v38M320 10v38"/>
-<g transform="translate(80 0)">
-<g transform="translate(-58.5 7)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.3"/></g>
-<text class="number" x="15" y="26" textLength="65" lengthAdjust="spacingAndGlyphs">11,558</text>
-<text class="label" y="48">Profile Views</text>
+<path class="divider" d="M128 10v30M256 10v30"/>
+<g transform="translate(64 0)">
+<g transform="translate(-46.75 7) scale(.8)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12Q12 -4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.3"/></g>
+<text class="number" x="12" y="23" textLength="51.5" lengthAdjust="spacingAndGlyphs">11,560</text>
+<text class="label" y="42">Profile Views</text>
 </g>
-<g transform="translate(240 0)">
-<g transform="translate(-38 7)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></g>
-<text class="number" x="15" y="26" textLength="24" lengthAdjust="spacingAndGlyphs">61</text>
-<text class="label" y="48">Stars</text>
+<g transform="translate(192 0)">
+<g transform="translate(-30.5 7) scale(.8)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></g>
+<text class="number" x="12" y="23" textLength="19" lengthAdjust="spacingAndGlyphs">61</text>
+<text class="label" y="42">Stars</text>
 </g>
-<g transform="translate(400 0)">
-<g transform="translate(-38 7)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 4a4 4 0 0 1 0 8m2 2.5c3 1 4 3 4 6.5"/></g>
-<text class="number" x="15" y="26" textLength="24" lengthAdjust="spacingAndGlyphs">52</text>
-<text class="label" y="48">Followers</text>
+<g transform="translate(320 0)">
+<g transform="translate(-30.5 7) scale(.8)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 4a4 4 0 0 1 0 8m2 2.5c3 1 4 3 4 6.5"/></g>
+<text class="number" x="12" y="23" textLength="19" lengthAdjust="spacingAndGlyphs">52</text>
+<text class="label" y="42">Followers</text>
 </g>
 </svg>

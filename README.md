@@ -11,7 +11,7 @@
 
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
-<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=1ff6bc781da8f918d35ef2049b37a9db158c1199c252e872f01b4eb941ffa385" alt="Profile views, GitHub stars and followers" width="480"/></a>
+<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=84cdbf633e5fc6e577fe1decfd6e6aa508b35b04ee9e756d7b85434c73056cc5" alt="Profile views, GitHub stars and followers" width="384"/></a>
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
@@ -53,35 +53,12 @@
 <details open>
 <summary><strong>How I Approach Problems</strong></summary>
 
-<table width="100%">
-<tr>
-
-<td align="center" valign="middle" width="25%">
-
-<h3><sup>🔎</sup> Notice</h3><p>Find something that is slow, repetitive or inefficient.</p>
-
-</td>
-
-<td align="center" valign="middle" width="25%">
-
-<h3><sup>🧩</sup> Understand</h3><p>Break down the workflow, constraints and root cause.</p>
-
-</td>
-
-<td align="center" valign="middle" width="25%">
-
-<h3><sup>🛠️</sup> Build</h3><p>Create a practical solution using the right technology.</p>
-
-</td>
-
-<td align="center" valign="middle" width="25%">
-
-<h3><sup>📈</sup> Improve</h3><p>Measure the result, iterate and simplify.</p>
-
-</td>
-
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/process-mobile.svg"/>
+    <img src="profile/process.svg" alt="Notice: Spot slow, repetitive or inefficient work. Understand: Trace the workflow, its limits and the root cause. Build: Choose the right tools for a practical solution. Improve: Measure the results, iterate and simplify."/>
+  </picture>
+</p>
 
 </details>
 
@@ -89,62 +66,12 @@
 <details open>
 <summary><strong>Things I'm Building & Exploring</strong></summary>
 
-<table width="100%">
-<tr>
-
-<td align="center" valign="top" width="33%">
-
-<img
-  src="https://api.iconify.design/lucide/app-window-mac.svg?color=%23367C91"
-  alt="Practical Software"
-  width="41"
-  height="41"
-/>
-
-<h3>Practical Software</h3>
-
-<p>
-Building useful applications that solve real-world problems.
+<p align="center">
+  <picture>
+    <source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/exploring-mobile.svg"/>
+    <img src="profile/exploring.svg" alt="Practical Software: Building useful applications that solve real-world problems. APIs &amp; Automation: Connecting systems and simplifying workflows through automation. Product Design: Designing intuitive interfaces and meaningful digital experiences."/>
+  </picture>
 </p>
-
-</td>
-
-<td align="center" valign="top" width="33%">
-
-<img
-  src="https://api.iconify.design/lucide/workflow.svg?color=%23367C91"
-  alt="APIs and Automation"
-  width="41"
-  height="41"
-/>
-
-<h3>APIs & Automation</h3>
-
-<p>
-Connecting systems and simplifying workflows through automation.
-</p>
-
-</td>
-
-<td align="center" valign="top" width="33%">
-
-<img
-  src="https://api.iconify.design/lucide/panels-top-left.svg?color=%23367C91"
-  alt="Product Design"
-  width="41"
-  height="41"
-/>
-
-<h3>Product Design</h3>
-
-<p>
-Designing intuitive interfaces and meaningful digital experiences.
-</p>
-
-</td>
-
-</tr>
-</table>
 
 </details>
 

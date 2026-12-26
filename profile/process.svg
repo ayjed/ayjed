@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="129" viewBox="0 0 864 129" role="img" aria-labelledby="title desc">
+  <title id="title">How I Approach Problems</title>
+  <desc id="desc">Notice: Spot slow, repetitive or inefficient work. Understand: Trace the workflow, its limits and the root cause. Build: Choose the right tools for a practical solution. Improve: Measure the results, iterate and simplify.</desc>
+  <style>
+    svg { color: #367C91; }
+    text { font: 14px "Segoe UI", Ubuntu, Arial, sans-serif; fill: #A9BDD0; }
+    .title { font-size: 17px; font-weight: 600; fill: #F0F6FC; }
+    .step { font-size: 26px; font-weight: 600; fill: #4593A8; font-variant-numeric: tabular-nums; }
+    .flow { stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-dasharray: .2 7; opacity: .8; }
+    @media (prefers-color-scheme: light) {
+      text { fill: #435365; }
+      .title { fill: #161B22; }
+      .step { fill: #2D6E81; }
+    }
+  </style>
+  <path class="flow" d="M140 28h152m64 0h152m64 0h152"/>
+  <g text-anchor="middle">
+    <g transform="translate(108 0)">
+      <text class="step" text-anchor="middle" x="0" y="37">01</text>
+      <text class="title" y="67">Notice</text>
+      <text y="91">Spot slow, repetitive<tspan x="0" dy="20">or inefficient work.</tspan></text>
+    </g>
+    <g transform="translate(324 0)">
+      <text class="step" text-anchor="middle" x="0" y="37">02</text>
+      <text class="title" y="67">Understand</text>
+      <text y="91">Trace the workflow, its<tspan x="0" dy="20">limits and the root cause.</tspan></text>
+    </g>
+    <g transform="translate(540 0)">
+      <text class="step" text-anchor="middle" x="0" y="37">03</text>
+      <text class="title" y="67">Build</text>
+      <text y="91">Choose the right tools for<tspan x="0" dy="20">a practical solution.</tspan></text>
+    </g>
+    <g transform="translate(756 0)">
+      <text class="step" text-anchor="middle" x="0" y="37">04</text>
+      <text class="title" y="67">Improve</text>
+      <text y="91">Measure the results,<tspan x="0" dy="20">iterate and simplify.</tspan></text>
+    </g>
+  </g>
+</svg>

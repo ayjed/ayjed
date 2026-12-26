@@ -32,30 +32,30 @@ def render(views: int, stars: int, followers: int) -> str:
     ]
     title = " · ".join(f"{label}: {count:,}" for label, count, _ in metrics)
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="61" viewBox="0 0 480 61" role="img" aria-labelledby="summary">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="384" height="54" viewBox="0 0 384 54" role="img" aria-labelledby="summary">',
         f"<title id=\"summary\">{title}</title>",
         """<style>
   text { font-family: "Segoe UI", Ubuntu, Arial, sans-serif; text-anchor: middle; }
-  .number { font-size: 20.7px; font-weight: 600; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
-  .label { font-size: 14px; fill: #A9BDD0; }
+  .number { font-size: 16.6px; font-weight: 500; fill: #F0F6FC; font-variant-numeric: tabular-nums; }
+  .label { font-size: 13px; fill: #A9BDD0; }
   .divider { stroke: #30363D; }
   @media (prefers-color-scheme: light) {
     .number { fill: #161B22; }
     .label { fill: #435365; }
     .divider { stroke: #A9BDD0; }
   }
-  @media (max-width: 400px) { .label { font-size: 17px; } }
+  @media (max-width: 350px) { .label { font-size: 15px; } }
 </style>""",
-        '<path class="divider" d="M160 10v38M320 10v38"/>',
+        '<path class="divider" d="M128 10v30M256 10v30"/>',
     ]
-    for center, (label, value, icon) in zip((80, 240, 400), metrics):
+    for center, (label, value, icon) in zip((64, 192, 320), metrics):
         number = f"{value:,}"
-        width = min(110, len(str(value)) * 12 + number.count(",") * 5)
+        width = min(88, len(str(value)) * 9.5 + number.count(",") * 4)
         parts.extend([
             f'<g transform="translate({center} 0)">',
-            f'<g transform="translate({-width / 2 - 26:g} 7)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</g>',
-            f'<text class="number" x="15" y="26" textLength="{width}" lengthAdjust="spacingAndGlyphs">{number}</text>',
-            f'<text class="label" y="48">{label}</text>',
+            f'<g transform="translate({-width / 2 - 21:g} 7) scale(.8)" fill="none" stroke="#367C91" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</g>',
+            f'<text class="number" x="12" y="23" textLength="{width:g}" lengthAdjust="spacingAndGlyphs">{number}</text>',
+            f'<text class="label" y="42">{label}</text>',
             '</g>',
         ])
     return "\n".join([*parts, "</svg>", ""])
