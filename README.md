@@ -9,22 +9,10 @@
   width="100%"
 />
 
-<!-- ORIGINAL THREE ANIMATED MESSAGES -->
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=30363D&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"/>
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1800&color=A9BDD0&center=true&vCenter=true&width=900&height=40&repeat=true&lines=Keep+coding%2C+stay+innovative%2C+and+build+the+future!;Keep+Learning.+Keep+Building.+Keep+Growing.;Let's+create+something+amazing!"
-    alt="Animated Developer Message"
-    width="100%"
-  />
-</picture>
-
-<!-- PROFILE VIEWS, STARS & FOLLOWERS -->
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=ayjed&label=Profile%20Views&color=367C91&style=flat" alt="Profile Views"/>&nbsp;
-<img src="https://img.shields.io/github/stars/ayjed?style=flat&logo=github&logoColor=F0F6FC&label=Stars&color=367C91&labelColor=161B22" alt="GitHub Stars"/>&nbsp;
-<a href="https://github.com/ayjed?tab=followers"><img src="https://img.shields.io/github/followers/ayjed?style=flat&logo=github&logoColor=F0F6FC&label=Followers&color=367C91&labelColor=161B22" alt="GitHub Followers"/></a>
-</p>
+<img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
+<br/>
+<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=ec01ee0837db981f3b3354c7fb09e3c2950afee9fe54613bcda6c3284b95dc6a" alt="Profile views, GitHub stars and followers" width="480"/></a>
+<img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
 <p>

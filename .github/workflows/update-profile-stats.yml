@@ -10,6 +10,7 @@ on:
       - ".github/workflows/update-profile-stats.yml"
       - "scripts/generate_contributor_stats.py"
       - "scripts/normalize_language_card.py"
+      - "scripts/generate_profile_metrics.py"
 
 permissions:
   contents: write
@@ -56,6 +57,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_contributor_stats.py --output "${RUNNER_TEMP}/profile-stats/contributors.svg"
 
+      - name: Refresh profile metrics
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -B scripts/generate_profile_metrics.py
+
       - name: Validate and publish SVGs
         shell: bash
         run: |
@@ -91,7 +98,7 @@ jobs:
 
           readme_path = Path("README.md")
           readme = readme_path.read_text(encoding="utf-8")
-          for filename in ("stats.svg", "top-langs.svg", "contributors.svg"):
+          for filename in ("stats.svg", "top-langs.svg", "contributors.svg", "metrics.svg"):
               image_path = f"profile/{filename}"
               digest = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
               pattern = re.compile(
@@ -119,8 +126,8 @@ jobs:
           set -euo pipefail
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg
-          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg; then
+          git add -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg profile/metrics.svg
+          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg profile/metrics.svg; then
             echo "Profile cards are unchanged; skipping commit."
             exit 0
           fi

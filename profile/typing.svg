@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="36" viewBox="0 0 540 36" role="img" aria-labelledby="intro">
+  <title id="intro">Keep coding, stay innovative, and build the future! Keep Learning. Keep Building. Keep Growing. Let's create something amazing!</title>
+  <style>
+    text { font: 500 15px Consolas, "Liberation Mono", monospace; fill: #A9BDD0; }
+    rect { fill: #367C91; }
+    @media (prefers-color-scheme: light) { text { fill: #30363D; } }
+    .line { opacity: 0; }
+    .first { opacity: 1; }
+    rect { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: cycle 14.4s linear var(--delay) infinite both; }
+      text { animation: type 14.4s var(--delay) infinite both; }
+      rect { opacity: 1; animation: cursor 14.4s var(--delay) infinite both; }
+      @keyframes cycle { 0%, 31% { opacity: 1; } 33.33%, 100% { opacity: 0; } }
+      @keyframes type {
+        0% { clip-path: inset(-20% 100% -20% 0) fill-box; animation-timing-function: steps(var(--letters)); }
+        20.833%, 100% { clip-path: inset(-20% 0) fill-box; }
+      }
+      @keyframes cursor {
+        0% { transform: translateX(0); animation-timing-function: steps(var(--letters)); }
+        20.833%, 100% { transform: translateX(var(--length)); }
+      }
+    }
+  </style>
+  <g class="line first" transform="translate(40.5 0)" style="--delay: -14.4s; --letters: 51; --length: 459px">
+    <text y="22" textLength="459" lengthAdjust="spacingAndGlyphs">Keep coding, stay innovative, and build the future!</text>
+    <rect x="2" y="8" width="2" height="17" rx="1"/>
+  </g>
+  <g class="line" transform="translate(76.5 0)" style="--delay: -9.6s; --letters: 43; --length: 387px">
+    <text y="22" textLength="387" lengthAdjust="spacingAndGlyphs">Keep Learning. Keep Building. Keep Growing.</text>
+    <rect x="2" y="8" width="2" height="17" rx="1"/>
+  </g>
+  <g class="line" transform="translate(130.5 0)" style="--delay: -4.8s; --letters: 31; --length: 279px">
+    <text y="22" textLength="279" lengthAdjust="spacingAndGlyphs">Let's create something amazing!</text>
+    <rect x="2" y="8" width="2" height="17" rx="1"/>
+  </g>
+</svg>
