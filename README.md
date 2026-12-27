@@ -11,7 +11,8 @@
 
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
-<a href="https://github.com/ayjed?tab=followers"><img src="profile/metrics.svg?v=80b77129b0682444381e64a05f1512fd10aac97444589f97d51958d09ca74f0a" alt="Profile views, GitHub stars and followers" width="384"/></a>
+<a href="https://github.com/ayjed?tab=followers"><img src="https://ayjed-profile-metrics.vercel.app/metrics.svg" alt="Profile views, GitHub stars and followers" width="384"/></a>
+<!-- Static rollback: <img src="profile/metrics.svg?v=80b77129b0682444381e64a05f1512fd10aac97444589f97d51958d09ca74f0a" alt="Profile views, GitHub stars and followers" width="384"/> -->
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
