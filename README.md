@@ -31,22 +31,10 @@
 ---
 
 <!-- SITEPULSE PROJECT SPOTLIGHT -->
-<div align="center">
-
-<h3>SitePulse - Open-Source Website Monitoring</h3>
-
-<p>Monitor uptime. Track TLS expiry. Stay ahead of incidents.</p>
-
-<p>
-<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-SITEPULSE-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Explore SitePulse"/></a>
-<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/github/v/release/ayjed/SitePulse?label=Latest%20Release&style=for-the-badge&logo=github&logoColor=F0F6FC&color=367C91&labelColor=161B22" alt="Latest SitePulse release version"/></a>
+<p align="center">
+  <a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="profile/sitepulse.svg?v=6de3dd5955b233a25d12dbddf6e4ac0e4a49cc0bc1ae0ecf8cf35bba6069995f" width="100%" height="140" alt="Download SitePulse v0.1.0 — Open-source website monitoring with uptime checks, TLS expiry monitoring and incident alerts."/></a><br/>
+  <a href="https://github.com/ayjed/SitePulse"><img src="profile/sitepulse-repository.svg" width="100%" height="34" alt="Explore the SitePulse repository on GitHub — Self-Hosted · MIT License"/></a>
 </p>
-<a href="https://github.com/ayjed/SitePulse/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Download the latest SitePulse release"/></a>
-<p>
-  <sub>Open Source · Self-Hosted · MIT License</sub>
-</p>
-
-</div>
 
 ---
 

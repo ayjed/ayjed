@@ -11,6 +11,7 @@ on:
       - "scripts/generate_contributor_stats.py"
       - "scripts/normalize_language_card.py"
       - "scripts/generate_profile_metrics.py"
+      - "scripts/update_sitepulse_release.py"
 
 permissions:
   contents: write
@@ -62,6 +63,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -B scripts/generate_profile_metrics.py
+
+      - name: Refresh SitePulse release
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B scripts/update_sitepulse_release.py
+          git add -- profile/sitepulse.svg
 
       - name: Validate and publish SVGs
         shell: bash
@@ -127,7 +138,7 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg profile/metrics.svg
-          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg profile/metrics.svg; then
+          if git diff --cached --quiet -- README.md profile/stats.svg profile/top-langs.svg profile/contributors.svg profile/metrics.svg profile/sitepulse.svg; then
             echo "Profile cards are unchanged; skipping commit."
             exit 0
           fi
