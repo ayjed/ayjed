@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="365" role="img" aria-labelledby="title">
+<title id="title">const ayjed = {   role: &quot;Developer · UI/UX Designer · Open-Source Maintainer&quot;,   building: &quot;SitePulse, web applications, mobile apps and APIs&quot;,   focus: &quot;Automation, system reliability and intuitive product design&quot;,   openTo: &quot;Open source, collaboration and opportunities&quot; };</title>
+<style>
+svg {color:#A9BDD0}
+text {font:400 14.5px "Mona Sans VF", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Backtick Fix", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji"; fill:#C9D1D9}
+.minor {fill:#8B949E;font-size:13px}
+.frame {fill:#161B22;stroke:#30363D}
+.full {width:calc(100% - 1px)}
+.rule {stroke:#30363D;stroke-width:1}
+.off {fill:#30363D}
+.on {fill:#579BAD}
+@media(prefers-color-scheme:light){
+ svg {color:#57606A} text {fill:#57606A}  .minor {fill:#57606A}
+ .frame {fill:#F6F8FA;stroke:#D0D7DE}  .rule {stroke:#D0D7DE}  .off {fill:#D0D7DE} .on {fill:#367C91}
+}
+.mono,.minor{font-family:"Cascadia Mono",Consolas,"Liberation Mono",monospace}.mono{font-size:12px}.kw{fill:#8FD4E4}.str{fill:#B3D3C7}.prop{fill:#AEC6E2}@media(prefers-color-scheme:light){.kw{fill:#075F75}.str{fill:#24604F}.prop{fill:#395C88}}@media(max-width:263px){.mono{font-size:10.6px}.minor{font-size:10.5px!important}}
+</style>
+<g transform="translate(0 10)">
+<rect class="frame full" x=".5" y=".5" height="354" rx="10"/>
+<circle cx="20" cy="21" r="3" class="on"/>
+<circle cx="31" cy="21" r="3" class="off"/>
+<circle cx="42" cy="21" r="3" class="off"/>
+<text x="59" y="26" class="minor" text-anchor="start" style="font-size:12px;">ayjed — current-focus.js</text>
+<line class="rule" x1="0" y1="42" x2="100%" y2="42"/>
+<text class="mono" x="13" y="67" xml:space="preserve"><tspan class="kw">const</tspan> ayjed = {</text>
+<text class="mono" x="13" y="86" xml:space="preserve"><tspan class="prop">  role</tspan>:<tspan class="str"></tspan></text>
+<text class="mono" x="13" y="105" xml:space="preserve"><tspan class="str">   &quot;Developer · UI/UX Designer ·</tspan></text>
+<text class="mono" x="13" y="124" xml:space="preserve"><tspan class="str">   Open-Source Maintainer&quot;,</tspan></text>
+<text class="mono" x="13" y="143" xml:space="preserve"><tspan class="prop">  building</tspan>:<tspan class="str"></tspan></text>
+<text class="mono" x="13" y="162" xml:space="preserve"><tspan class="str">   &quot;SitePulse, web applications,</tspan></text>
+<text class="mono" x="13" y="181" xml:space="preserve"><tspan class="str">   mobile apps and APIs&quot;,</tspan></text>
+<text class="mono" x="13" y="200" xml:space="preserve"><tspan class="prop">  focus</tspan>:<tspan class="str"></tspan></text>
+<text class="mono" x="13" y="219" xml:space="preserve"><tspan class="str">   &quot;Automation, system</tspan></text>
+<text class="mono" x="13" y="238" xml:space="preserve"><tspan class="str">   reliability and intuitive</tspan></text>
+<text class="mono" x="13" y="257" xml:space="preserve"><tspan class="str">   product design&quot;,</tspan></text>
+<text class="mono" x="13" y="276" xml:space="preserve"><tspan class="prop">  openTo</tspan>:<tspan class="str"></tspan></text>
+<text class="mono" x="13" y="295" xml:space="preserve"><tspan class="str">   &quot;Open source, collaboration</tspan></text>
+<text class="mono" x="13" y="314" xml:space="preserve"><tspan class="str">   and opportunities&quot;</tspan></text>
+<text class="mono" x="13" y="333" xml:space="preserve">};</text>
+<rect class="on" x="29" y="322" width="6" height="13" rx="1"/>
+</g>
+</svg>

@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/update-profile-stats.yml"
+      - "scripts/profile_theme.py"
+      - "scripts/profile_layout.py"
       - "scripts/generate_contributor_stats.py"
       - "scripts/normalize_language_card.py"
       - "scripts/generate_profile_metrics.py"
@@ -102,34 +104,7 @@ jobs:
           mv profile/.stats.svg.tmp profile/stats.svg
           mv profile/.top-langs.svg.tmp profile/top-langs.svg
           mv profile/.contributors.svg.tmp profile/contributors.svg
-          python - <<'PY'
-          import hashlib
-          import re
-          from pathlib import Path
-
-          readme_path = Path("README.md")
-          readme = readme_path.read_text(encoding="utf-8")
-          for filename in ("stats.svg", "top-langs.svg", "contributors.svg", "metrics.svg"):
-              image_path = f"profile/{filename}"
-              digest = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
-              pattern = re.compile(
-                  r'(?P<prefix>src=["\'])'
-                  + re.escape(image_path)
-                  + r'(?:\?[^"\']*)?(?P<quote>["\'])'
-              )
-              readme, count = pattern.subn(
-                  lambda match: (
-                      f"{match.group('prefix')}{image_path}"
-                      f"?v={digest}{match.group('quote')}"
-                  ),
-                  readme,
-              )
-              if count != 1:
-                  raise SystemExit(
-                      f"Expected one README image reference for {image_path}; found {count}"
-                  )
-          readme_path.write_text(readme, encoding="utf-8")
-          PY
+          python -B scripts/profile_theme.py stats.svg top-langs.svg contributors.svg metrics.svg
 
       - name: Commit changed profile cards
         shell: bash

@@ -23,7 +23,7 @@
 <p>I build scalable applications, craft intuitive digital experiences and contribute to open-source software that solves real-world problems.</p>
 
 <p>
-<img src="https://img.shields.io/badge/Open_to-Opportunities-367C91?style=flat&labelColor=161B22" alt="Open to Opportunities"/>
+<picture><img src="profile/availability.svg" alt="Open to opportunities" width="166"/></picture>
 </p>
 
 </div>
@@ -66,25 +66,14 @@
 
 <!-- SKILLS & TOOLS -->
 <details open>
-<summary><strong>Skills & Tools</strong></summary>
+<summary><strong>Skills &amp; Tools</strong></summary>
 
-<div align="center">
-
-<div><strong>Languages & Frameworks</strong></div>
-
-<img
-  src="https://skillicons.dev/icons?i=php,js,html,css,dart,flutter,mysql,laravel,tailwindcss&theme=dark&perline=9"
-  alt="Languages and Frameworks"
-/>
-
-<div><strong>Development & Design Tools</strong></div>
-
-<img
-  src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark&perline=5"
-  alt="Development and Design Tools"
-/>
-
-</div>
+<p align="center">
+<picture>
+  <source media="(max-width: 1119px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/skills-mobile.svg"/>
+  <img src="profile/skills.svg" width="100%" alt="Languages and frameworks. PHP, JavaScript, HTML5, CSS3, Dart, Flutter, MySQL, Laravel, Tailwind CSS. Development and design tools. Git, GitHub, Visual Studio Code, Figma, Postman."/>
+</picture>
+</p>
 
 </details>
 
@@ -121,46 +110,11 @@
 
 <div align="center">
 
-<!-- GITHUB STREAK FIRST -->
-<img
-  src="profile/streak.svg"
-  alt="GitHub Streak Statistics"
-  width="60%"
-/>
+<p><picture><img src="profile/streak.svg?v=21e234ba3cc4c7992485618d4e167d551006976b925f71b0ac65df407681d14e" alt="GitHub Streak Statistics" width="100%"/></picture></p>
 
-<!-- GITHUB STATISTICS CARDS -->
-<table width="100%">
-<tr>
+<p><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/stats.svg?v=2847ce80171348a675efacae2e0229ec76fa611200a56e8a76a06c8b9a38c3cd"/><img src="profile/stats.svg?v=2847ce80171348a675efacae2e0229ec76fa611200a56e8a76a06c8b9a38c3cd" width="100%" alt="GitHub Stats and Grade"/></picture><picture><source media="(max-width: 1079px)" width="100%" height="7" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/><img src="profile/projects/gutter.svg" width="2%" height="1" alt=""/></picture><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/top-langs.svg?v=3b14f1f02a48d842cc9efe96152ab95079546252e0b554e2b21801ab6c2638d0"/><img src="profile/top-langs.svg?v=3b14f1f02a48d842cc9efe96152ab95079546252e0b554e2b21801ab6c2638d0" width="100%" alt="Most Used Languages"/></picture></p>
 
-<td align="center" valign="top" width="50%">
-
-<img
-  src="profile/stats.svg?v=290fd6834d4d686b343465b54c958b100bf7cd4bafe6c555aae18a5788e228a0"
-  alt="GitHub Stats and Grade"
-  width="100%"
-/>
-
-</td>
-
-<td align="center" valign="top" width="50%">
-
-<img
-  src="profile/top-langs.svg?v=bdbca4685546669eb39a8b14936c76b0c2d2000749219248db8163f045ea14f1"
-  alt="Most Used Languages"
-  width="100%"
-/>
-
-</td>
-
-</tr>
-</table>
-
-<!-- CONTRIBUTOR STATISTICS CARD -->
-<img
-  src="profile/contributors.svg?v=d3dfa242b68238026419a579d89cb44ae5712854cd7357e980dacce7710dc050"
-  alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution"
-  width="100%"
-/>
+<p><picture><img src="profile/contributors.svg?v=5b07b81ddad4b163faa603184f60968d80972637225ca84f440cc8cab1333196" alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution" width="100%"/></picture></p>
 
 </div>
 
@@ -173,11 +127,16 @@
 <div align="center">
 
 <!-- CONTRIBUTION GRAPH -->
-<img
-  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayjed&bg_color=0D1117&color=A9BDD0&line=367C91&point=F0F6FC&area=true&area_color=367C91&hide_border=true&custom_title=Contribution%20Activity"
-  alt="GitHub Contribution Activity Graph"
-  width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayjed&bg_color=FFFFFF&color=57606A&line=367C91&point=1F2328&area=true&area_color=367C91&hide_border=true&custom_title=Contribution%20Activity"
+  />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ayjed&bg_color=0D1117&color=A9BDD0&line=367C91&point=F0F6FC&area=true&area_color=367C91&hide_border=true&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity Graph"
+    width="100%"
+  />
+</picture>
 
 <!-- PAC-MAN CONTRIBUTION ANIMATION -->
 <picture>
@@ -204,18 +163,12 @@
 <details open>
 <summary><strong>Developer Quotes</strong></summary>
 
-<div align="center">
-
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&weight=500&duration=3200&pause=2200&color=30363D&center=true&vCenter=true&width=1050&height=36&repeat=true&lines=Design+is+how+it+works.+-+Steve+Jobs;Talk+is+cheap.+Show+me+the+code.+-+Linus+Torvalds;The+best+way+to+predict+the+future+is+to+invent+it.+-+Alan+Kay;Good+programmers+write+code+that+humans+can+understand.+-+Martin+Fowler;Premature+optimization+is+the+root+of+all+evil.+-+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+-+Edsger+Dijkstra;Debugging+is+twice+as+hard+as+writing+the+code.+-+Brian+Kernighan"/>
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&weight=500&duration=3200&pause=2200&color=A9BDD0&center=true&vCenter=true&width=1050&height=36&repeat=true&lines=Design+is+how+it+works.+-+Steve+Jobs;Talk+is+cheap.+Show+me+the+code.+-+Linus+Torvalds;The+best+way+to+predict+the+future+is+to+invent+it.+-+Alan+Kay;Good+programmers+write+code+that+humans+can+understand.+-+Martin+Fowler;Premature+optimization+is+the+root+of+all+evil.+-+Donald+Knuth;Simplicity+is+prerequisite+for+reliability.+-+Edsger+Dijkstra;Debugging+is+twice+as+hard+as+writing+the+code.+-+Brian+Kernighan"
-    alt="Animated Developer Quotes"
-    width="100%"
-  />
+  <source media="(max-width: 1119px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/quotes-mobile.svg"/>
+  <img src="profile/quotes.svg" width="100%" alt="Design is how it works. — Steve Jobs. Talk is cheap. Show me the code. — Linus Torvalds. The best way to predict the future is to invent it. — Alan Kay. Good programmers write code that humans can understand. — Martin Fowler. Premature optimization is the root of all evil. — Donald Knuth. Simplicity is prerequisite for reliability. — Edsger Dijkstra. Debugging is twice as hard as writing the code. — Brian Kernighan."/>
 </picture>
-
-</div>
+</p>
 
 </details>
 
@@ -223,52 +176,23 @@
 <details open>
 <summary><strong>What I'm Currently Working On</strong></summary>
 
-```javascript
-const ayjed = {
-  role: "Developer · UI/UX Designer · Open-Source Maintainer",
-  building: "SitePulse, web applications, mobile apps and APIs",
-  focus: "Automation, system reliability and intuitive product design",
-  openTo: "Open source, collaboration and opportunities"
-};
-```
+<p align="center">
+<a href="profile/current-focus.md" title="View and copy the JavaScript object"><picture>
+  <source media="(max-width: 1119px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/focus-mobile.svg"/>
+  <img src="profile/focus.svg" width="100%" alt="const ayjed = {   role: &quot;Developer · UI/UX Designer · Open-Source Maintainer&quot;,   building: &quot;SitePulse, web applications, mobile apps and APIs&quot;,   focus: &quot;Automation, system reliability and intuitive product design&quot;,   openTo: &quot;Open source, collaboration and opportunities&quot; };"/>
+</picture></a>
+</p>
 
 </details>
 
 <!-- CONTRIBUTORS & SUPPORT -->
 <details open>
-<summary><strong>Contributors & Support</strong></summary>
+<summary><strong>Contributors &amp; Support</strong></summary>
 
-<div align="center">
-
-<h3>
-  <img
-    src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Red%20Heart.png"
-    alt="Heart"
-    width="35"
-    height="35"
-  />
-  Contributors
-</h3>
-
-<p>
-  Thank you to everyone who contributes to my projects.
-  <br/>
-  Every pull request, issue and idea helps make these repositories better.
+<p align="center">
+<picture><img src="profile/community.svg" width="418" alt="Built Together. Thank you to everyone who contributes. Every pull request, issue and idea makes these projects better."/></picture>
+<a href="https://github.com/sponsors/ayjed"><img src="profile/support.svg" width="418" alt="Support Open Source. My open-source work stays free. Sponsorship helps cover development costs. Sponsor my work on GitHub."/></a>
 </p>
-
-<br/>
-
-<h3>☕ Support My Open-Source Work</h3>
-
-<p>
-  My open-source work stays free, but development has real costs.
-  <br/>
-  If you'd like to help, consider supporting my work through GitHub Sponsors.
-</p>
-
-<a href="https://github.com/sponsors/ayjed"><img src="https://img.shields.io/badge/SPONSOR-MY%20WORK-367C91?style=for-the-badge&logo=githubsponsors&logoColor=F0F6FC&labelColor=161B22" alt="GitHub Sponsors"/></a>
-
-</div>
 
 </details>
 
@@ -276,19 +200,10 @@ const ayjed = {
 <details open>
 <summary><strong>Contact Me</strong></summary>
 
-<div align="center">
-
 <p align="center">
-<a href="https://github.com/ayjed" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" height="45" alt="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://www.motekra.com" title="Motekra Portfolio"><img src="https://raw.githubusercontent.com/ayjed/MOTEKRA/main/public/assets/brand/motekra-mark.png" width="45" height="45" alt="Motekra"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/akinwumi-ayomiposi/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="45" height="45" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="https://wa.me/2347067664476" title="WhatsApp"><img src="https://api.iconify.design/logos/whatsapp-icon.svg" width="45" height="45" alt="WhatsApp"/></a>&nbsp;&nbsp;
-<a href="mailto:akinwumiayomiposi76@gmail.com" title="Email"><img src="https://api.iconify.design/logos/google-gmail.svg" width="45" height="45" alt="Email"/></a>
+<picture><img src="profile/contact/heading.svg" width="100%" alt="Let&#x27;s build something together. Open to collaborations, exciting projects and new opportunities."/></picture><br/>
+<a href="https://github.com/ayjed" title="View my GitHub profile"><picture><source media="(max-width: 365px)" width="46" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/contact/github.svg"/><img src="profile/contact/github.svg" width="56" alt="View my GitHub profile"/></picture></a><a href="https://www.motekra.com" title="Visit MOTEKRA"><picture><source media="(max-width: 365px)" width="46" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/contact/motekra.svg"/><img src="profile/contact/motekra.svg" width="56" alt="Visit MOTEKRA"/></picture></a><a href="https://www.linkedin.com/in/akinwumi-ayomiposi/" title="Connect on LinkedIn"><picture><source media="(max-width: 365px)" width="46" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/contact/linkedin.svg"/><img src="profile/contact/linkedin.svg" width="56" alt="Connect on LinkedIn"/></picture></a><a href="https://wa.me/2347067664476" title="Message me on WhatsApp"><picture><source media="(max-width: 365px)" width="46" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/contact/whatsapp.svg"/><img src="profile/contact/whatsapp.svg" width="56" alt="Message me on WhatsApp"/></picture></a><a href="mailto:akinwumiayomiposi76@gmail.com" title="Email me"><picture><source media="(max-width: 365px)" width="46" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/contact/email.svg"/><img src="profile/contact/email.svg" width="56" alt="Email me"/></picture></a>
 </p>
-
-<sub>Open to collaborations, exciting projects and new opportunities.</sub>
-
-</div>
 
 </details>
 

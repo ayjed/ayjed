@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="255" viewBox="0 0 500 255" fill="none" role="img" aria-labelledby="descId">
-        <title id="titleId" />
-        <desc id="descId" />
-        <style>
-          .header {
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="224" role="img" aria-labelledby="title" data-layout="fluid">
+<title id="title">Most Used Languages</title>
+<desc>Most Used Languages Python 31.24% PHP 23.82% TypeScript 17.12% JavaScript 11.11% Dart 7.32% CSS 4.98% Blade 3.74% Shell 0.67%</desc>
+<style>
+.header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
             fill: #F0F6FC;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
@@ -11,7 +11,7 @@
             /* Selector detects Firefox */
             .header { font-size: 15.5px; }
           }
-          
+
     @keyframes slideInAnimation {
       from {
         width: 0;
@@ -51,10 +51,10 @@
       animation: growWidthAnimation 0.6s ease-in-out forwards;
     }
     .progress-background { fill: #30363D; }
-    
-          
 
-          
+
+
+
       /* Animations */
       @keyframes scaleInAnimation {
         from {
@@ -72,114 +72,104 @@
           opacity: 1;
         }
       }
-    
-          
-        </style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .card-bg { width: calc(100% - 1px); }
 
-        
-        <defs>
-          
-          
-        </defs>
-        
+    .header { font-size: 15px; }
 
-        <rect data-testid="card-bg" class="card-bg" x="0.5" y="0.5" rx="8" height="99%" stroke="#30363D" width="499" fill="#161B22" stroke-opacity="1" />
+    .lang-name { font-size: 13px; }
 
-        
-      <g data-testid="card-title" transform="translate(25, 35)">
-        <g transform="translate(0, 0)">
-      <text x="0" y="0" class="header" data-testid="header">Most Used Languages</text>
-    </g>
-      </g>
-    
-
-        <g data-testid="main-card-body" transform="translate(0, 55)">
-          
-    <svg data-testid="lang-items" x="25">
-      
-  
-      <mask id="rect-mask">
+    @media(max-width: 345px) { .lang-name { font-size: 12px; } }
+    @media(max-width: 280px) { .lang-name { font-size: 10.5px; } }
+/* profile light palette */
+  @media (prefers-color-scheme: light) {
+    .card-bg { fill: #F6F8FA; stroke: #D0D7DE; }
+    .header { fill: #1F2328; }
+    .lang-name, .stat { fill: #57606A; }
+    .progress-background { fill: #D0D7DE; }
+}
+</style>
+<rect class="card-bg" x=".5" y=".5" height="223" rx="8" fill="#161B22" stroke="#30363D"/>
+<text xmlns="http://www.w3.org/2000/svg" x="17" y="29" class="header" data-testid="header">Most Used Languages</text>
+<svg x="5%" width="90%" y="48" height="7" viewBox="0 0 450 8" preserveAspectRatio="none">
+<mask xmlns="http://www.w3.org/2000/svg" id="rect-mask">
           <rect x="0" y="0" width="450" height="8" fill="white" rx="5" />
         </mask>
-        
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="140.58" height="8" fill="#3572A5" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="140.58" y="0" width="107.18" height="8" fill="#4F5D95" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="247.76000000000002" y="0" width="77.03" height="8" fill="#3178c6" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="324.79" y="0" width="49.99" height="8" fill="#f1e05a" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="374.78000000000003" y="0" width="32.96" height="8" fill="#00B4AB" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="407.74" y="0" width="22.42" height="8" fill="#663399" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="430.16" y="0" width="16.82" height="8" fill="#f7523f" />
-      
-        <rect mask="url(#rect-mask)" data-testid="lang-progress" x="446.98" y="0" width="13.02" height="8" fill="#89e051" />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="140.58" height="8" fill="#3572A5" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="140.58" y="0" width="107.18" height="8" fill="#4F5D95" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="247.76000000000002" y="0" width="77.03" height="8" fill="#3178c6" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="324.79" y="0" width="49.99" height="8" fill="#f1e05a" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="374.78000000000003" y="0" width="32.96" height="8" fill="#00B4AB" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="407.74" y="0" width="22.42" height="8" fill="#663399" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="430.16" y="0" width="16.82" height="8" fill="#f7523f" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="446.98" y="0" width="13.02" height="8" fill="#89e051" />
+</svg>
+<svg x="5%" y="75" overflow="visible">
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         Python 31.24%
       </text>
     </g>
-  </g><g transform="translate(0, 45)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 38)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#4F5D95" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         PHP 23.82%
       </text>
     </g>
-  </g><g transform="translate(0, 90)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 76)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         TypeScript 17.12%
       </text>
     </g>
-  </g><g transform="translate(0, 135)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 114)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         JavaScript 11.11%
       </text>
     </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
+  </g>
+</svg>
+<svg x="54%" y="75" overflow="visible">
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#00B4AB" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         Dart 7.32%
       </text>
     </g>
-  </g><g transform="translate(0, 45)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 38)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         CSS 4.98%
       </text>
     </g>
-  </g><g transform="translate(0, 90)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 76)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#f7523f" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         Blade 3.74%
       </text>
     </g>
-  </g><g transform="translate(0, 135)">
+  </g>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(0 114)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
         Shell 0.67%
       </text>
     </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
-        </g>
-      </svg>
+  </g>
+</svg>
+</svg>

@@ -7,6 +7,8 @@ on:
   push:
     paths:
       - ".github/workflows/streak-stats.yml"
+      - "scripts/profile_theme.py"
+      - "scripts/profile_layout.py"
       - "README.md"
 
 permissions:
@@ -44,6 +46,7 @@ jobs:
           mkdir -p profile
           cp "$generated" profile/.streak.svg.tmp
           mv profile/.streak.svg.tmp profile/streak.svg
+          python3 -B scripts/profile_theme.py streak.svg
 
       - name: Commit changed SVG
         shell: bash
@@ -51,8 +54,8 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- profile/streak.svg
-          if git diff --cached --quiet -- profile/streak.svg; then
+          git add -- profile/streak.svg README.md
+          if git diff --cached --quiet -- profile/streak.svg README.md; then
             echo "Streak SVG is unchanged; skipping commit."
             exit 0
           fi

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="22" viewBox="0 0 166 22" role="img" aria-labelledby="title">
+<title id="title">Open to opportunities</title>
+<style>
+  text { fill: #A9BDD0; font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+  @media (prefers-color-scheme: light) { text { fill: #57606A; } }
+</style>
+<circle cx="10" cy="11" r="3.5" fill="#367C91"/>
+<text x="21" y="15.5">Open to opportunities</text>
+</svg>

@@ -324,7 +324,7 @@ def render_card(
 ) -> str:
     metrics = [
         ("Unique human contributors", "Unique human", "contributors", all_contributors),
-        ("Repos with external contributors", "Repos with external", "contributors", external_repositories),
+        ("Repos with external contributors", "Repos with", "external help", external_repositories),
         ("Merged co-authored PRs", "Co-authored", "PRs merged", coauthored_prs),
     ]
     description = [f"{label}: {value:,}" for label, _, _, value in metrics]
@@ -332,70 +332,88 @@ def render_card(
         f"{login}: {count:,} contributions ({share:.1f}%)"
         for login, _, count, share in contributors
     )
+    size = len(contributors)
+    height = 222 if size else 132
     elements = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="205" viewBox="0 0 800 205" role="img" aria-labelledby="title desc">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="{height}" role="img" aria-labelledby="title desc">',
         '<title id="title">Contributor Statistics</title>',
         f'<desc id="desc">{html.escape(". ".join(description))}</desc>',
         """<style>
-  text { font-family: "Segoe UI", Ubuntu, Helvetica, sans-serif; fill: #C9D1D9; }
-  .heading, .login { fill: #F0F6FC; }
-  /* Match the rendered 18px headings on the half-width, 500-unit cards. */
-  .heading { font-size: 18px; font-weight: 600; transform: scale(.78); }
-  .metric { font-size: 13px; }
-  .value { fill: #A9BDD0; font-size: 22px; font-weight: 700; }
-  .login { font-weight: 500; font-size: 16px; }
-  .detail { font-size: 15px; }
-  .share { fill: #A9BDD0; font-weight: 600; }
-  .mobile { display: none; }
-  @media (max-width: 600px) {
-    .desktop { display: none; }
-    .mobile { display: inline; }
-    .heading { font-size: 24px; transform: none; }
-    .metric { font-size: 21px; }
-    .value { font-size: 29px; }
-    .login { font-size: 22px; transform: translateY(-14px); }
-    .detail { font-size: 22px; }
-    .portrait { transform: translateY(-9px) scale(.85); }
+  text { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #C9D1D9; }
+  .frame { width: calc(100% - 1px); }
+  .heading { font-weight: 600; font-size: 15px; fill: #F0F6FC; }
+  .value { fill: #A9BDD0; font-size: 22px; font-weight: 600; }
+  .login { fill: #F0F6FC; font-size: 14px; font-weight: 600; }
+  .share { fill: #A9BDD0; font-weight: 500; }
+  .compact { display: none; }
+  @media (max-width: 685px) {
+    .wide { display: none; }
+    .compact { display: inline; }
+    .value { font-size: 19px; }
+    .label { font-size: 11px; }
+    .login { font-size: 13px; }
+    .small .portrait { transform: translateY(5px) scale(.84); }
+    .list .portrait { transform: scale(.39); }
+    .list .login { font-size: 12px; }\n    .list .total { font-size: 11px; }
+  }
+  @media (max-width: 340px) {
+    .label { font-size: 10.5px; }
+    .login { font-size: 12px; }
   }
 </style>""",
-        '<rect x=".5" y=".5" width="799" height="204" rx="8" fill="#161B22" stroke="#30363D"/>',
-        '<g transform="translate(26 25)"><text class="heading">Contributor Statistics</text></g>',
+        f'<rect class="frame" x=".5" y=".5" height="{height - 1}" rx="8" fill="#161B22" stroke="#30363D"/>',
+        '<text class="heading" x="17" y="26">Contributor Statistics</text>',
         '<g text-anchor="middle">',
-        '<path class="desktop" d="M266 40v21 M534 40v21 M24 73H776" stroke="#30363D"/>',
+        '<g stroke="#30363D"><line x1="33.333%" x2="33.333%" y1="42" y2="75"/>'
+        '<line x1="66.667%" x2="66.667%" y1="42" y2="75"/>'
+        '<line x1="3%" x2="97%" y1="91" y2="91"/></g>',
     ]
-    for x, (label, first, second, value) in zip((136, 400, 664), metrics):
+    for i, (label, first, second, value) in enumerate(metrics):
+        x = f"{(i + .5) * 100 / 3:g}%"
         elements.extend([
-            f'<g class="metric" transform="translate({x} 0)">',
-            f'<text class="desktop" y="57"><tspan class="value">{value:,}</tspan>'
-            f'<tspan dx="9" dy="-2">{label}</tspan></text>',
-            f'<text class="mobile value" x="-90" y="65">{value:,}</text>',
-            f'<text class="mobile" x="26" y="51">{first}</text>',
-            f'<text class="mobile" x="26" y="72">{second}</text>',
-            '</g>',
+            f'<text class="value" x="{x}" y="55">{value:,}</text>',
+            f'<text class="wide" x="{x}" y="75">{label}</text>',
+            f'<text class="compact label" x="{x}" y="70">{first}</text>',
+            f'<text class="compact label" x="{x}" y="83">{second}</text>',
         ])
-    spacing = min(300, 770 // max(1, len(contributors)))
+    # Reuse each portrait for the horizontal showcase and the narrow list.
     for index, (login, avatar, count, share) in enumerate(contributors):
-        x = 400 + (2 * index + 1 - len(contributors)) * spacing // 2
-        clip_id = f"avatar-{index}"
-        fit = ' textLength="139" lengthAdjust="spacingAndGlyphs"' if len(login) > 13 else ""
+        step = min(40, 96 / size)
+        x = 50 + (index - (size - 1) / 2) * step
+        clip = f"clip-{index}"
+        name = html.escape(login)
+        # Reserve room for counts in the narrow list, including long account names.
+        units = sum(1.5 if ch in "MWmw" else 1 for ch in login)
+        limit = 84 if size == 2 else 94
+        fit = f' textLength="{limit}" lengthAdjust="spacingAndGlyphs"' if units > 12 else ""
         elements.extend([
-            f'<g transform="translate({x} 0)">',
-            '<g transform="translate(0 115)"><g class="portrait">',
-            f'<defs><clipPath id="{clip_id}"><circle r="24"/></clipPath></defs>',
-            f'<image href="{html.escape(avatar, quote=True)}" x="-24" y="-24" width="48" height="48" clip-path="url(#{clip_id})"/>',
-            '<circle r="29" fill="none" stroke="#30363D" stroke-width="3"/>',
-            f'<circle r="29" fill="none" stroke="#367C91" stroke-width="3" pathLength="100" '
+            '<defs>',
+            f'<clipPath id="{clip}"><circle r="23"/></clipPath>',
+            f'<g id="portrait-{index}">',
+            f'<image href="{html.escape(avatar, quote=True)}" x="-23" y="-23" width="46" height="46" clip-path="url(#{clip})"/>',
+            '<circle r="27" fill="none" stroke="#30363D" stroke-width="3"/>',
+            f'<circle r="27" fill="none" stroke="#367C91" stroke-width="3" pathLength="100" '
             f'stroke-dasharray="{share:.6f} 100" transform="rotate(-90)"/>',
-            '</g></g>',
-            f'<text class="login" y="165"{fit}>{html.escape(login)}</text>',
-            f'<text class="desktop detail" y="187">{count:,}<tspan fill="#8B949E">  &#183;  </tspan>'
+            '</g></defs>',
+            f'<svg x="{x:g}%" overflow="visible" class="{"wide" if size > 2 else "small"}">',
+            f'<g transform="translate(0 134)"><use class="portrait" href="#portrait-{index}"/></g>',
+            f'<text class="login" y="183"{fit}>{name}</text>',
+            f'<text y="202">{count:,}<tspan fill="#8B949E">  &#183;  </tspan>'
             f'<tspan class="share">{share:.1f}%</tspan></text>',
-            f'<text class="mobile detail" y="173">{count:,}</text>',
-            f'<text class="mobile detail share" y="195">{share:.1f}%</text>',
-            '</g>',
+            '</svg>',
         ])
+        if size > 2:
+            y = 92 + (index + .5) * 128 / size
+            elements.extend([
+                f'<g class="compact list" transform="translate(0 {y:g})">',
+                f'<g transform="translate(23 0)"><use class="portrait" href="#portrait-{index}"/></g>',
+                f'<text class="login" x="41" y="4" text-anchor="start"{fit}>{name}</text>',
+                f'<text x="75%" class="total" y="4" text-anchor="end">{count:,}</text>',
+                f'<text class="share" x="96%" y="4" text-anchor="end">{share:.1f}%</text>',
+                '</g>',
+            ])
     if not contributors:
-        elements.append('<text x="400" y="165" font-size="18">No attributed external human contributors found.</text>')
+        elements.append('<text x="50%" y="116">No external contributors yet.</text>')
     elements.extend(["</g>", "</svg>"])
     return "\n".join(elements) + "\n"
 
