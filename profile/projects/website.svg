@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="25" viewBox="0 0 130 25" role="img" aria-label="Website">
+  <style>
+    svg { color: #5797A9; }
+    text { fill: #A9BDD0; font: 500 13.5px "Segoe UI", Ubuntu, Arial, sans-serif; }
+    @media (prefers-color-scheme: light) {
+      svg { color: #367C91; }
+      text { fill: #344B60; }
+    }
+  </style>
+  <g transform="translate(16 7) scale(0.66667)" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3L10 14M10 5H5a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2v-5"/></g>
+  <text x="37" y="20">Website</text>
+</svg>

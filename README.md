@@ -104,50 +104,26 @@
 <details open>
 <summary><strong>Featured Projects</strong></summary>
 
-<table width="100%">
-<tr>
-
-<!-- SITEPULSE -->
-<td width="50%" align="center" valign="top">
-
-<h2>SitePulse</h2>
-
-<a href="https://github.com/ayjed/SitePulse"><img src="profile/projects/sitepulse-preview.png" alt="SitePulse Homepage and Monitoring Dashboard" width="100%"/></a>
-
 <p align="center">
-<a href="https://github.com/ayjed/SitePulse"><img src="https://img.shields.io/badge/GITHUB-REPO-30363D?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="SitePulse Repository"/></a>&nbsp;
-<a href="https://github.com/ayjed/SitePulse#readme"><img src="https://img.shields.io/badge/PROJECT-DOCS-367C91?style=for-the-badge&logo=readthedocs&logoColor=F0F6FC&labelColor=161B22" alt="SitePulse Documentation"/></a>
+  <a href="https://github.com/ayjed/SitePulse"><img src="profile/projects/sitepulse-card.svg" alt="SitePulse · Open Source. An open-source, self-hosted monitoring platform for uptime, TLS expiry and incident alerts. MIT License. Official release published December 14, 2026."/></a><picture><source media="(max-width: 1231px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/inline.svg"/><img src="profile/projects/motekra-card.svg" alt=""/></picture><br/>
+  <a href="https://github.com/ayjed/SitePulse"><img src="profile/projects/repository.svg" alt="SitePulse Repository"/></a><a href="https://github.com/ayjed/SitePulse#readme"><img src="profile/projects/documentation.svg" alt="SitePulse Documentation"/></a>
+  <picture>
+    <source media="(max-width: 1231px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/>
+    <img src="profile/projects/gutter.svg" alt=""/>
+  </picture><picture>
+    <source media="(max-width: 1231px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/motekra-card.svg"/>
+    <img src="profile/projects/gutter.svg" alt="MOTEKRA · Digital Products. High-performance web and mobile products designed to help ambitious businesses grow and create impact. Web development, mobile development and product design."/>
+  </picture><picture>
+    <source media="(max-width: 570px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/inline.svg"/>
+    <source media="(max-width: 1231px)" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/>
+    <img src="profile/projects/gutter.svg" alt=""/>
+  </picture>
+  <a href="https://github.com/ayjed/MOTEKRA"><img src="profile/projects/repository.svg" alt="MOTEKRA Repository"/></a><a href="https://www.motekra.com"><img src="profile/projects/website.svg" alt="MOTEKRA Website"/></a>
 </p>
 
-<p align="left">An open-source, self-hosted monitoring platform for uptime, TLS expiry and incident alerts.</p>
-<p align="left"><sub>Official release published December 14, 2026.</sub></p>
-
-</td>
-
-<!-- MOTEKRA -->
-<td width="50%" align="center" valign="top">
-
-<h2>MOTEKRA</h2>
-
-<a href="https://www.motekra.com"><img src="profile/projects/motekra-preview.png" alt="Motekra Website and Digital Product Preview" width="100%"/></a>
-
 <p align="center">
-<a href="https://github.com/ayjed/MOTEKRA"><img src="https://img.shields.io/badge/GITHUB-REPO-30363D?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Motekra Repository"/></a>&nbsp;
-<a href="https://www.motekra.com"><img src="https://img.shields.io/badge/VIEW-WEBSITE-367C91?style=for-the-badge&logo=googlechrome&logoColor=F0F6FC&labelColor=161B22" alt="Motekra Website"/></a>
+  <a href="https://github.com/ayjed?tab=repositories"><img src="profile/projects/more-projects.svg" alt="Explore More Projects"/></a>
 </p>
-
-<p align="left">High-performance web and mobile products designed to help ambitious businesses grow and create impact.</p>
-
-</td>
-
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/ayjed?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-MORE%20PROJECTS-367C91?style=for-the-badge&logo=github&logoColor=F0F6FC&labelColor=161B22" alt="Explore More Projects"/></a>
-
-</div>
 
 </details>
 
