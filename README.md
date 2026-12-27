@@ -12,7 +12,7 @@
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
 <a href="https://github.com/ayjed?tab=followers"><img src="https://ayjed-profile-metrics.vercel.app/metrics.svg" alt="Profile views, GitHub stars and followers" width="384"/></a>
-<!-- Static rollback: <img src="profile/metrics.svg?v=c21e99875bf2eaf4c248edda77ae72a88f29e30da49e54b15c0990e297a439b7" alt="Profile views, GitHub stars and followers" width="384"/> -->
+<!-- Static rollback: <img src="profile/metrics.svg?v=63aa964c13750593e233ab301925cba5be0415e37beca79ed378dbb60ba2adfb" alt="Profile views, GitHub stars and followers" width="384"/> -->
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
@@ -135,7 +135,7 @@
 <td align="center" valign="top" width="50%">
 
 <img
-  src="profile/stats.svg?v=6adc9d5386ca8c7c80c5112960ac915eb7f478cd8a97776fab9d94d0bf600a11"
+  src="profile/stats.svg?v=290fd6834d4d686b343465b54c958b100bf7cd4bafe6c555aae18a5788e228a0"
   alt="GitHub Stats and Grade"
   width="100%"
 />
