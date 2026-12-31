@@ -110,7 +110,7 @@
 
 <div align="center">
 
-<p><picture><img src="profile/streak.svg?v=92f2bf352cd2fa6a20e658bcb1d99990cd76b0285948d3981285f2e98533ce11" alt="GitHub Streak Statistics" width="100%"/></picture></p>
+<p><picture><img src="profile/streak.svg?v=4f66712ea2374c74cadc77ccc40cc2cdd666dcddedfaf6b623a9e3910d204c3a" alt="GitHub Streak Statistics" width="100%"/></picture></p>
 
 <p><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/stats.svg?v=448ce912090428fefa295b4db573d1126093be6490e4a67269b49baf48482daf"/><img src="profile/stats.svg?v=448ce912090428fefa295b4db573d1126093be6490e4a67269b49baf48482daf" width="100%" alt="GitHub Stats and Grade"/></picture><picture><source media="(max-width: 1079px)" width="100%" height="7" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/><img src="profile/projects/gutter.svg" width="2%" height="1" alt=""/></picture><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/top-langs.svg?v=810616d3f996621cd27b5cbb9bd11b53cc90ead599432a96befd976df9a22fb2"/><img src="profile/top-langs.svg?v=810616d3f996621cd27b5cbb9bd11b53cc90ead599432a96befd976df9a22fb2" width="100%" alt="Most Used Languages"/></picture></p>
 
