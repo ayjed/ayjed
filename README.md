@@ -12,7 +12,7 @@
 <img src="profile/typing.svg" alt="Animated Developer Message" width="540"/>
 <br/>
 <a href="https://github.com/ayjed?tab=followers"><img src="https://ayjed-profile-metrics.vercel.app/metrics.svg" alt="Profile views, GitHub stars and followers" width="384"/></a>
-<!-- Static rollback: <img src="profile/metrics.svg?v=d5296cb4e0b638659e4107933ea7361782ffc2c42a81b641db8f52db97e5b0b3" alt="Profile views, GitHub stars and followers" width="384"/> -->
+<!-- Static rollback: <img src="profile/metrics.svg?v=6e066f2193551141d417984745635d1d788818000842fa430680f84256007ead" alt="Profile views, GitHub stars and followers" width="384"/> -->
 <img src="https://komarev.com/ghpvc/?username=ayjed&style=pixel" width="1" height="1" alt=""/>
 
 <!-- INTRODUCTION -->
@@ -112,7 +112,7 @@
 
 <p><picture><img src="profile/streak.svg?v=4f66712ea2374c74cadc77ccc40cc2cdd666dcddedfaf6b623a9e3910d204c3a" alt="GitHub Streak Statistics" width="100%"/></picture></p>
 
-<p><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/stats.svg?v=448ce912090428fefa295b4db573d1126093be6490e4a67269b49baf48482daf"/><img src="profile/stats.svg?v=448ce912090428fefa295b4db573d1126093be6490e4a67269b49baf48482daf" width="100%" alt="GitHub Stats and Grade"/></picture><picture><source media="(max-width: 1079px)" width="100%" height="7" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/><img src="profile/projects/gutter.svg" width="2%" height="1" alt=""/></picture><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/top-langs.svg?v=810616d3f996621cd27b5cbb9bd11b53cc90ead599432a96befd976df9a22fb2"/><img src="profile/top-langs.svg?v=810616d3f996621cd27b5cbb9bd11b53cc90ead599432a96befd976df9a22fb2" width="100%" alt="Most Used Languages"/></picture></p>
+<p><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/stats.svg?v=0dd23ac99ea8335fe4bcac680b7411a2bb339cf27cbf7c0170426c3a9a209120"/><img src="profile/stats.svg?v=0dd23ac99ea8335fe4bcac680b7411a2bb339cf27cbf7c0170426c3a9a209120" width="100%" alt="GitHub Stats and Grade"/></picture><picture><source media="(max-width: 1079px)" width="100%" height="7" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/projects/row-break.svg"/><img src="profile/projects/gutter.svg" width="2%" height="1" alt=""/></picture><picture><source media="(min-width: 1080px)" width="49%" srcset="https://raw.githubusercontent.com/ayjed/ayjed/main/profile/top-langs.svg?v=ade7dab5d6f13ae73ad9a3f7dd735a15535f4d541d96c309cafe0cc60efc897b"/><img src="profile/top-langs.svg?v=ade7dab5d6f13ae73ad9a3f7dd735a15535f4d541d96c309cafe0cc60efc897b" width="100%" alt="Most Used Languages"/></picture></p>
 
 <p><picture><img src="profile/contributors.svg?v=ac1704384917abd97f846764e43bf28aa8d8b85bae278ca8eaecb466a53e5ab7" alt="Contributor Statistics: human contributors, external-contributor repositories, co-authored pull requests and contributor distribution" width="100%"/></picture></p>
 
