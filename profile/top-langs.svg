@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="224" role="img" aria-labelledby="title" data-layout="fluid">
 <title id="title">Most Used Languages</title>
-<desc>Most Used Languages Python 27.98% PHP 23.44% TypeScript 20.14% JavaScript 9.91% Blade 6.67% Dart 6.47% CSS 4.72% Shell 0.66%</desc>
+<desc>Most Used Languages Python 27.97% PHP 23.44% TypeScript 20.14% JavaScript 9.90% Blade 6.67% Dart 6.47% CSS 4.72% Shell 0.69%</desc>
 <style>
 .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -95,21 +95,21 @@
 <mask xmlns="http://www.w3.org/2000/svg" id="rect-mask">
           <rect x="0" y="0" width="450" height="8" fill="white" rx="5" />
         </mask>
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="125.92" height="8" fill="#3572A5" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="125.92" y="0" width="105.5" height="8" fill="#4F5D95" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="231.42000000000002" y="0" width="90.64" height="8" fill="#3178c6" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="322.06" y="0" width="44.58" height="8" fill="#f1e05a" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="366.64" y="0" width="30.03" height="8" fill="#f7523f" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="396.66999999999996" y="0" width="29.12" height="8" fill="#00B4AB" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="425.78999999999996" y="0" width="21.24" height="8" fill="#663399" />
-<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="447.03" y="0" width="12.97" height="8" fill="#89e051" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="0" y="0" width="125.88" height="8" fill="#3572A5" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="125.88" y="0" width="105.47" height="8" fill="#4F5D95" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="231.35" y="0" width="90.61" height="8" fill="#3178c6" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="321.96" y="0" width="44.56" height="8" fill="#f1e05a" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="366.52" y="0" width="30.02" height="8" fill="#f7523f" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="396.53999999999996" y="0" width="29.11" height="8" fill="#00B4AB" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="425.65" y="0" width="21.24" height="8" fill="#663399" />
+<rect xmlns="http://www.w3.org/2000/svg" mask="url(#rect-mask)" data-testid="lang-progress" x="446.89" y="0" width="13.1" height="8" fill="#89e051" />
 </svg>
 <svg x="5%" y="75" overflow="visible">
 <g xmlns="http://www.w3.org/2000/svg" transform="translate(0 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Python 27.98%
+        Python 27.97%
       </text>
     </g>
   </g>
@@ -133,7 +133,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        JavaScript 9.91%
+        JavaScript 9.90%
       </text>
     </g>
   </g>
@@ -167,7 +167,7 @@
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#89e051" />
       <text data-testid="lang-name" x="15" y="10" class="lang-name">
-        Shell 0.66%
+        Shell 0.69%
       </text>
     </g>
   </g>
